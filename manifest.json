@@ -1,0 +1,671 @@
+[
+  {
+    "title": "Как наладить режим сна, если засыпаете в разное время",
+    "path": "articles/naladit-rezhim-sna.html",
+    "category": "Повседневное здоровье",
+    "topic": "Сон",
+    "description": "Начните с устойчивого времени подъёма, которое реально соблюдать большую часть недели. Затем сдвигайте вечерние привычки так, чтобы оставалось достаточно времени для сна. Если…",
+    "canonical": "https://bariatria.pro/tpost/practical-naladit-rezhim-sna",
+    "destination": "https://bariatria.pro/tpost/practical-naladit-rezhim-sna",
+    "utm": "https://bariatria.pro/tpost/practical-naladit-rezhim-sna?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=naladit-rezhim-sna",
+    "citations": [
+      "https://www.cdc.gov/sleep/about/index.html"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что делать, если просыпаетесь ночью и долго засыпаете",
+    "path": "articles/nochnye-probuzhdeniya.html",
+    "category": "Повседневное здоровье",
+    "topic": "Сон",
+    "description": "Если сон не возвращается и вы всё сильнее напрягаетесь, ненадолго выйдите из кровати, займитесь спокойным делом при приглушённом свете и вернитесь, когда снова потянет в сон. Такой…",
+    "canonical": "https://bariatria.pro/tpost/night-awakenings",
+    "destination": "https://bariatria.pro/tpost/night-awakenings",
+    "utm": "https://bariatria.pro/tpost/night-awakenings?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=nochnye-probuzhdeniya",
+    "citations": [
+      "https://www.nhlbi.nih.gov/health/insomnia/treatment"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Когда храп и дневная сонливость требуют проверки",
+    "path": "articles/hrap-i-ustalost.html",
+    "category": "Повседневное здоровье",
+    "topic": "Сон",
+    "description": "Запишитесь к врачу, если вместе с громким храпом близкие замечают остановки дыхания, вы просыпаетесь с ощущением удушья или часто засыпаете днём. Такое сочетание может указывать на…",
+    "canonical": "https://bariatria.pro/tpost/snoring-and-sleepiness",
+    "destination": "https://bariatria.pro/tpost/snoring-and-sleepiness",
+    "utm": "https://bariatria.pro/tpost/snoring-and-sleepiness?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=hrap-i-ustalost",
+    "citations": [
+      "https://www.nhs.uk/conditions/sleep-apnoea/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как вести дневник сна, чтобы увидеть закономерность",
+    "path": "articles/dnevnik-sna.html",
+    "category": "Повседневное здоровье",
+    "topic": "Сон",
+    "description": "Отмечайте время, когда легли, приблизительное время засыпания, подъём и самочувствие днём. Несколько дней с одинаковыми полями дадут врачу или вам больше материала для разговора, чем…",
+    "canonical": "https://bariatria.pro/tpost/practical-dnevnik-sna",
+    "destination": "https://bariatria.pro/tpost/practical-dnevnik-sna",
+    "utm": "https://bariatria.pro/tpost/practical-dnevnik-sna?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=dnevnik-sna",
+    "citations": [
+      "https://www.cdc.gov/sleep/about/index.html"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как меньше сидеть, когда весь день за компьютером",
+    "path": "articles/aktivnost-pri-sidyachey-rabote.html",
+    "category": "Повседневное здоровье",
+    "topic": "Движение",
+    "description": "Привяжите короткие перерывы с движением к тому, что и так происходит в течение дня. Можно пройтись после встречи, встать во время звонка без видео или сделать небольшой круг после обеда.",
+    "canonical": "https://bariatria.pro/tpost/practical-aktivnost-pri-sidyachey-rabote",
+    "destination": "https://bariatria.pro/tpost/practical-aktivnost-pri-sidyachey-rabote",
+    "utm": "https://bariatria.pro/tpost/practical-aktivnost-pri-sidyachey-rabote?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=aktivnost-pri-sidyachey-rabote",
+    "citations": [
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как начать больше ходить пешком, если давно мало двигались",
+    "path": "articles/nachat-hodit-peshkom.html",
+    "category": "Повседневное здоровье",
+    "topic": "Движение",
+    "description": "Начните с короткого знакомого маршрута в комфортном темпе, который сможете повторить. Когда прогулка перестанет выбивать вас из сил и станет привычной, можно постепенно прибавить время…",
+    "canonical": "https://bariatria.pro/tpost/practical-nachat-hodit-peshkom",
+    "destination": "https://bariatria.pro/tpost/practical-nachat-hodit-peshkom",
+    "utm": "https://bariatria.pro/tpost/practical-nachat-hodit-peshkom?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=nachat-hodit-peshkom",
+    "citations": [
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как начать силовые упражнения дома без сложной программы",
+    "path": "articles/pervye-silovye.html",
+    "category": "Повседневное здоровье",
+    "topic": "Движение",
+    "description": "Выберите простые движения, которые можете выполнить управляемо и в комфортной амплитуде. Для старта подойдут вставание со стула или отжимание от стены, если эти движения вам доступны.",
+    "canonical": "https://bariatria.pro/tpost/practical-pervye-silovye",
+    "destination": "https://bariatria.pro/tpost/practical-pervye-silovye",
+    "utm": "https://bariatria.pro/tpost/practical-pervye-silovye?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=pervye-silovye",
+    "citations": [
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как собрать обычный обед, чтобы он был сытным и разнообразным",
+    "path": "articles/obychnyy-sbalansirovannyy-obed.html",
+    "category": "Повседневное здоровье",
+    "topic": "Питание",
+    "description": "Возьмите источник белка, добавьте овощи или фрукты и выберите гарнир либо хлеб. Начните с еды, которая доступна вам по цене, времени и вкусу. Удобство влияет на то, получится ли…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/obychnyy-sbalansirovannyy-obed.html",
+    "destination": "https://bariatria.pro/everyday-balanced-diet",
+    "utm": "https://bariatria.pro/everyday-balanced-diet?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=obychnyy-sbalansirovannyy-obed",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что брать на работу на обед, если готовить каждый день некогда",
+    "path": "articles/obedy-na-rabotu.html",
+    "category": "Повседневное здоровье",
+    "topic": "Питание",
+    "description": "Соберите пару обедов из заготовок, которые легко комбинировать. Удобная основа — готовый гарнир, белковый компонент и овощи. На день без доступа к холодильнику заранее выберите…",
+    "canonical": "https://bariatria.pro/tpost/practical-obedy-na-rabotu",
+    "destination": "https://bariatria.pro/tpost/practical-obedy-na-rabotu",
+    "utm": "https://bariatria.pro/tpost/practical-obedy-na-rabotu?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=obedy-na-rabotu",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как составить список продуктов на неделю и меньше выбрасывать",
+    "path": "articles/pokupki-bez-pereplat.html",
+    "category": "Повседневное здоровье",
+    "topic": "Питание",
+    "description": "Сначала проверьте, что уже есть дома. Затем выберите несколько блюд с общими ингредиентами и купите столько, сколько реально сможете съесть или заморозить.",
+    "canonical": "https://bariatria.pro/tpost/practical-pokupki-bez-pereplat",
+    "destination": "https://bariatria.pro/tpost/practical-pokupki-bez-pereplat",
+    "utm": "https://bariatria.pro/tpost/practical-pokupki-bez-pereplat?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=pokupki-bez-pereplat",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как сравнивать продукты по этикетке и размеру порции",
+    "path": "articles/etiketka-na-100-grammov.html",
+    "category": "Повседневное здоровье",
+    "topic": "Этикетки",
+    "description": "Для сравнения двух продуктов смотрите одну и ту же единицу — обычно на 100 г или 100 мл. Чтобы оценить, сколько вы съедите, пересчитайте показатель на свою порцию или на всю упаковку.",
+    "canonical": "https://bariatria.pro/tpost/practical-etiketka-na-100-grammov",
+    "destination": "https://bariatria.pro/tpost/practical-etiketka-na-100-grammov",
+    "utm": "https://bariatria.pro/tpost/practical-etiketka-na-100-grammov?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=etiketka-na-100-grammov",
+    "citations": [
+      "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как заметить соль в привычном рационе",
+    "path": "articles/gde-mnogo-soli.html",
+    "category": "Повседневное здоровье",
+    "topic": "Этикетки",
+    "description": "Сравните хлеб, сыр, соусы, колбасы и готовые блюда, которые покупаете регулярно. Вклад продукта зависит и от цифры на этикетке, и от того, сколько и как часто вы его едите.",
+    "canonical": "https://bariatria.pro/tpost/practical-gde-mnogo-soli",
+    "destination": "https://bariatria.pro/tpost/practical-gde-mnogo-soli",
+    "utm": "https://bariatria.pro/tpost/practical-gde-mnogo-soli?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=gde-mnogo-soli",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как добавить клетчатку, если овощей и бобовых в рационе мало",
+    "path": "articles/kak-dobavit-kletchatku.html",
+    "category": "Повседневное здоровье",
+    "topic": "Питание",
+    "description": "Начните с одного привычного блюда и добавьте в него источник клетчатки. Увеличивайте количество постепенно и следите за переносимостью. Овощи и фрукты, бобовые и цельнозерновые…",
+    "canonical": "https://bariatria.pro/tpost/practical-kak-dobavit-kletchatku",
+    "destination": "https://bariatria.pro/tpost/practical-kak-dobavit-kletchatku",
+    "utm": "https://bariatria.pro/tpost/practical-kak-dobavit-kletchatku?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=kak-dobavit-kletchatku",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как вспомнить о воде в течение рабочего дня",
+    "path": "articles/voda-v-obychniy-den.html",
+    "category": "Повседневное здоровье",
+    "topic": "Питание",
+    "description": "Поставьте напиток там, где обычно проводите время, и свяжите питьё с повторяющимися событиями дня. Количество жидкости зависит от жары, нагрузки, питания, состояния здоровья и…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/voda-v-obychniy-den.html",
+    "destination": "https://bariatria.pro/hydration-without-formulas",
+    "utm": "https://bariatria.pro/hydration-without-formulas?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=voda-v-obychniy-den",
+    "citations": [
+      "https://www.nhs.uk/conditions/dehydration/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Как вести дневник питания без подсчёта каждой крошки",
+    "path": "articles/dnevnik-pitaniya-bez-peregruzki.html",
+    "category": "Повседневное здоровье",
+    "topic": "Дневники",
+    "description": "Выберите один вопрос и записывайте только то, что помогает на него ответить. Для вопроса о вечернем голоде достаточно времени еды, примерного состава и одной отметки о голоде до или после.",
+    "canonical": "https://bariatria.pro/tpost/practical-dnevnik-pitaniya-bez-peregruzki",
+    "destination": "https://bariatria.pro/tpost/practical-dnevnik-pitaniya-bez-peregruzki",
+    "utm": "https://bariatria.pro/tpost/practical-dnevnik-pitaniya-bez-peregruzki?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=dnevnik-pitaniya-bez-peregruzki",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как отслеживать привычку и не бросить записи через неделю",
+    "path": "articles/dnevnik-privychek.html",
+    "category": "Повседневное здоровье",
+    "topic": "Дневники",
+    "description": "Выберите одно наблюдаемое действие и один способ отмечать его. Формулировка «прогулялся после обеда» даёт понятный ответ. В конце недели можно увидеть, в какие дни это действие…",
+    "canonical": "https://bariatria.pro/tpost/practical-dnevnik-privychek",
+    "destination": "https://bariatria.pro/tpost/practical-dnevnik-privychek",
+    "utm": "https://bariatria.pro/tpost/practical-dnevnik-privychek?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=dnevnik-privychek",
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как подготовиться к первому профилактическому чекапу",
+    "path": "articles/pervyy-profilakticheskiy-vizit.html",
+    "category": "Повседневное здоровье",
+    "topic": "Профилактика",
+    "description": "Начните с записи к терапевту или уточните в своей поликлинике, доступен ли вам профилактический осмотр. Подготовьте список лекарств, прошлые результаты и семейный анамнез. Обследования…",
+    "canonical": "https://bariatria.pro/tpost/practical-pervyy-profilakticheskiy-vizit",
+    "destination": "https://bariatria.pro/tpost/practical-pervyy-profilakticheskiy-vizit",
+    "utm": "https://bariatria.pro/tpost/practical-pervyy-profilakticheskiy-vizit?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=pervyy-profilakticheskiy-vizit",
+    "citations": [
+      "https://roszdravnadzor.gov.ru/medactivities/documents/74898"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как правильно измерять давление дома",
+    "path": "articles/doma-izmerit-davlenie.html",
+    "category": "Повседневное здоровье",
+    "topic": "Наблюдение",
+    "description": "Используйте автоматический тонометр с подходящей манжетой на плечо. Перед измерением посидите спокойно около пяти минут. Стопы поставьте на пол, спину обоприте, руку положите на опору…",
+    "canonical": "https://bariatria.pro/tpost/blood-pressure-at-home",
+    "destination": "https://bariatria.pro/tpost/blood-pressure-at-home",
+    "utm": "https://bariatria.pro/tpost/blood-pressure-at-home?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=doma-izmerit-davlenie",
+    "citations": [
+      "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+      "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что записать перед визитом к врачу, если усталость не проходит",
+    "path": "articles/dlitelnaya-ustalost.html",
+    "category": "Повседневное здоровье",
+    "topic": "Наблюдение",
+    "description": "Если усталость держится несколько недель, мешает обычной жизни или сопровождается другими симптомами, запишитесь к врачу. Полезнее всего принести короткую хронологию того, что…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/dlitelnaya-ustalost.html",
+    "destination": "https://bariatria.pro/persistent-fatigue",
+    "utm": "https://bariatria.pro/persistent-fatigue?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=dlitelnaya-ustalost",
+    "citations": [
+      "https://www.nhs.uk/symptoms/tiredness-and-fatigue/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Как организовать сон после ночной смены",
+    "path": "articles/son-pri-smenah.html",
+    "category": "Повседневное здоровье",
+    "topic": "Сон",
+    "description": "Заранее выделите время для основного сна после смены и уменьшите свет и шум в комнате. При переменном графике полезно планировать сон отдельно для дней со сменой и свободных дней.",
+    "canonical": "https://bariatria.pro/tpost/practical-son-pri-smenah",
+    "destination": "https://bariatria.pro/tpost/practical-son-pri-smenah",
+    "utm": "https://bariatria.pro/tpost/practical-son-pri-smenah?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=son-pri-smenah",
+    "citations": [
+      "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что спросить у бариатрического хирурга на первом приёме",
+    "path": "articles/voprosy-hirurgu-pervyy-priem.html",
+    "category": "Бариатрия",
+    "topic": "До операции",
+    "description": "Попросите объяснить, какую операцию рассматривают в вашем случае, почему и как будет устроено наблюдение после выписки. Возьмите список лекарств, результаты обследований и перечень…",
+    "canonical": "https://bariatria.pro/tpost/practical-voprosy-hirurgu-pervyy-priem",
+    "destination": "https://bariatria.pro/tpost/practical-voprosy-hirurgu-pervyy-priem",
+    "utm": "https://bariatria.pro/tpost/practical-voprosy-hirurgu-pervyy-priem?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=voprosy-hirurgu-pervyy-priem",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как сравнить рукавную резекцию и шунтирование перед консультацией",
+    "path": "articles/sleeve-ili-shuntirovanie.html",
+    "category": "Бариатрия",
+    "topic": "До операции",
+    "description": "Сравнивайте операции по тому, как они могут повлиять на ваши симптомы, сопутствующие заболевания и дальнейшее наблюдение. При рукавной резекции уменьшают объём желудка, при желудочном…",
+    "canonical": "https://bariatria.pro/tpost/practical-sleeve-ili-shuntirovanie",
+    "destination": "https://bariatria.pro/tpost/practical-sleeve-ili-shuntirovanie",
+    "utm": "https://bariatria.pro/tpost/practical-sleeve-ili-shuntirovanie?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=sleeve-ili-shuntirovanie",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://asmbs.org/patients/faqs-of-bariatric-surgery/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что подготовить дома на первые дни после бариатрической операции",
+    "path": "articles/dom-pervye-dni-posle-operatsii.html",
+    "category": "Бариатрия",
+    "topic": "Восстановление",
+    "description": "До выписки попросите письменный план питья, питания, лекарств и активности, дату связи с командой и телефон на случай осложнений. Дома подготовьте место для отдыха, доступ к напиткам и…",
+    "canonical": "https://bariatria.pro/tpost/practical-dom-pervye-dni-posle-operatsii",
+    "destination": "https://bariatria.pro/tpost/practical-dom-pervye-dni-posle-operatsii",
+    "utm": "https://bariatria.pro/tpost/practical-dom-pervye-dni-posle-operatsii?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=dom-pervye-dni-posle-operatsii",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/",
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/complications/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что делать, если после бариатрии трудно пить",
+    "path": "articles/posle-operatsii-slozhno-pit.html",
+    "category": "Бариатрия",
+    "topic": "Питьё",
+    "description": "Если не удаётся удержать жидкость, повторяется рвота или мочи стало заметно меньше, сразу свяжитесь с хирургической командой. Если быстро связаться не получается, обратитесь в…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/posle-operatsii-slozhno-pit.html",
+    "destination": "https://bariatria.pro/hydration-after-bariatrics",
+    "utm": "https://bariatria.pro/hydration-after-bariatrics?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=posle-operatsii-slozhno-pit",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://www.nhs.uk/conditions/dehydration/",
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/complications/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Как понять, когда переходить к следующей текстуре после операции",
+    "path": "articles/perehod-na-sleduyushchuyu-teksturu.html",
+    "category": "Бариатрия",
+    "topic": "Текстуры",
+    "description": "Переходите по письменному плану вашей бариатрической команды. Перед новой текстурой уточните критерии перехода и что делать, если питьё или текущая еда переносятся хуже.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/perehod-na-sleduyushchuyu-teksturu.html",
+    "destination": "https://bariatria.pro/nutrition-after-bariatric-surgery",
+    "utm": "https://bariatria.pro/nutrition-after-bariatric-surgery?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=perehod-na-sleduyushchuyu-teksturu",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/",
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/complications/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Как выбрать рецепт пюре по выписке после бариатрии",
+    "path": "articles/kak-vybrat-pyure.html",
+    "category": "Бариатрия",
+    "topic": "Рецепты",
+    "description": "Если врач разрешил этап пюре, ищите в рецепте описание готовой консистенции и состав. Рецепт с названием «пюре» может содержать кожицу, волокна или кусочки, которые нужно учитывать по…",
+    "canonical": "https://bariatria.pro/tpost/practical-kak-vybrat-pyure",
+    "destination": "https://bariatria.pro/tpost/practical-kak-vybrat-pyure",
+    "utm": "https://bariatria.pro/tpost/practical-kak-vybrat-pyure?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=kak-vybrat-pyure",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как набирать белок после операции, когда аппетит небольшой",
+    "path": "articles/belok-posle-operatsii-net-appetita.html",
+    "category": "Бариатрия",
+    "topic": "Питание",
+    "description": "Уточните личную цель по белку и распределите переносимые источники на те приёмы пищи, которые предусмотрены вашим планом. Начните с разрешённых текстур. Если вы регулярно едите заметно…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/belok-posle-operatsii-net-appetita.html",
+    "destination": "https://bariatria.pro/protein-after-bariatrics",
+    "utm": "https://bariatria.pro/protein-after-bariatrics?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=belok-posle-operatsii-net-appetita",
+    "citations": [
+      "https://asmbs.org/patients/life-after-bariatric-surgery/",
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что заказать в кафе после бариатрической операции",
+    "path": "articles/posle-operatsii-v-kafe.html",
+    "category": "Бариатрия",
+    "topic": "Питание",
+    "description": "Сначала определите разрешённую текстуру и привычный объём порции. В кафе выбирайте блюдо, состав и приготовление которого можно уточнить. Если вы на раннем этапе и ни одно блюдо явно…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/posle-operatsii-v-kafe.html",
+    "destination": "https://bariatria.pro/eda-v-kafe-posle-bariatrii",
+    "utm": "https://bariatria.pro/eda-v-kafe-posle-bariatrii?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=posle-operatsii-v-kafe",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Как подготовить первый рабочий день после бариатрической операции",
+    "path": "articles/vyhod-na-rabotu-posle-bariatricheskoy-operatsii.html",
+    "category": "Бариатрия",
+    "topic": "Работа",
+    "description": "Согласуйте дату возвращения и ограничения нагрузки со своим хирургом. Для первого дня продумайте доступ к разрешённой еде, воде и перерывам. Физическая работа, дорога и длительная…",
+    "canonical": "https://bariatria.pro/tpost/practical-vyhod-na-rabotu-posle-bariatricheskoy-operatsii",
+    "destination": "https://bariatria.pro/tpost/practical-vyhod-na-rabotu-posle-bariatricheskoy-operatsii",
+    "utm": "https://bariatria.pro/tpost/practical-vyhod-na-rabotu-posle-bariatricheskoy-operatsii?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=vyhod-na-rabotu-posle-bariatricheskoy-operatsii",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/",
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/complications/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Как спланировать поездку после бариатрической операции",
+    "path": "articles/poezdka-posle-bariatricheskoy-operatsii.html",
+    "category": "Бариатрия",
+    "topic": "Поездки",
+    "description": "Если операция была недавно, согласуйте с хирургом дату и формат поездки, включая перелёт и длительное сидение. Уточните, как выполнять назначения в дороге и куда обращаться при…",
+    "canonical": "https://bariatria.pro/tpost/practical-poezdka-posle-bariatricheskoy-operatsii",
+    "destination": "https://bariatria.pro/tpost/practical-poezdka-posle-bariatricheskoy-operatsii",
+    "utm": "https://bariatria.pro/tpost/practical-poezdka-posle-bariatricheskoy-operatsii?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=poezdka-posle-bariatricheskoy-operatsii",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://asmbs.org/patients/life-after-bariatric-surgery/",
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/complications/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что записать, если после операции еда вызывает тошноту или рвоту",
+    "path": "articles/toshnota-posle-bariatricheskoy-operatsii.html",
+    "category": "Бариатрия",
+    "topic": "Самочувствие",
+    "description": "При повторной рвоте, ухудшении глотания или невозможности удерживать жидкость сразу свяжитесь с бариатрической командой. При сильной боли в животе, рвоте с кровью, спутанности или…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/toshnota-posle-bariatricheskoy-operatsii.html",
+    "destination": "https://bariatria.pro/vomiting-and-thiamine",
+    "utm": "https://bariatria.pro/vomiting-and-thiamine?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=toshnota-posle-bariatricheskoy-operatsii",
+    "citations": [
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/",
+      "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/complications/",
+      "https://bomss.org/bomss-overview-of-gp-management-of-patients-post-bariatric-surgery/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Почему после еды может стать плохо после бариатрии",
+    "path": "articles/samochuvstvie-posle-edy-demping.html",
+    "category": "Бариатрия",
+    "topic": "Самочувствие",
+    "description": "Отметьте, через сколько минут или часов после еды появились симптомы, и обсудите повторяющиеся эпизоды с врачом. Ранний и поздний демпинг могут проявляться в разное время, а слабость…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/samochuvstvie-posle-edy-demping.html",
+    "destination": "https://bariatria.pro/dumping-after-bariatrics",
+    "utm": "https://bariatria.pro/dumping-after-bariatrics?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=samochuvstvie-posle-edy-demping",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome/symptoms-causes",
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что взять на ежегодный визит после бариатрической операции",
+    "path": "articles/godovoy-vizit-posle-bariatricheskoy-operatsii.html",
+    "category": "Бариатрия",
+    "topic": "Наблюдение",
+    "description": "Возьмите выписку с видом операции, прошлые анализы и список лекарств и добавок с дозировками. После завершения наблюдения хирургической командой стоит не реже раза в год проверять,…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/godovoy-vizit-posle-bariatricheskoy-operatsii.html",
+    "destination": "https://bariatria.pro/lab-monitoring-after-bariatrics",
+    "utm": "https://bariatria.pro/lab-monitoring-after-bariatrics?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=godovoy-vizit-posle-bariatricheskoy-operatsii",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что показать врачу, если после бариатрии снижается ферритин",
+    "path": "articles/ferritin-posle-operatsii-priem.html",
+    "category": "Бариатрия",
+    "topic": "Анализы",
+    "description": "Покажите ферритин вместе с общим анализом крови и предыдущими результатами. Запасы железа могут снижаться до появления анемии. Ферритин также зависит от воспаления, поэтому врач…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/ferritin-posle-operatsii-priem.html",
+    "destination": "https://bariatria.pro/ferritin-after-bariatrics",
+    "utm": "https://bariatria.pro/ferritin-after-bariatrics?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=ferritin-posle-operatsii-priem",
+    "citations": [
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что делать, если спустя годы после операции вес постепенно растёт",
+    "path": "articles/ves-vozvrashchaetsya-posle-bariatricheskoy-operatsii.html",
+    "category": "Бариатрия",
+    "topic": "Вес",
+    "description": "Подготовьте динамику измерений и запишитесь к бариатрической команде или специалисту по лечению ожирения. Для оценки пригодятся дата операции, минимальный достигнутый вес, время начала…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/ves-vozvrashchaetsya-posle-bariatricheskoy-operatsii.html",
+    "destination": "https://bariatria.pro/weight-plateau-before-new-diet",
+    "utm": "https://bariatria.pro/weight-plateau-before-new-diet?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=ves-vozvrashchaetsya-posle-bariatricheskoy-operatsii",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что спросить у врача перед началом терапии GLP‑1",
+    "path": "articles/glp1-pervyy-vizit-voprosy.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало терапии",
+    "description": "До первой инъекции уточните цель лечения, схему по назначению, дату контрольного визита и способ связи при побочных эффектах. Возьмите список всех препаратов, чтобы врач мог оценить…",
+    "canonical": "https://bariatria.pro/tpost/practical-glp1-pervyy-vizit-voprosy",
+    "destination": "https://bariatria.pro/tpost/practical-glp1-pervyy-vizit-voprosy",
+    "utm": "https://bariatria.pro/tpost/practical-glp1-pervyy-vizit-voprosy?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-pervyy-vizit-voprosy",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что есть на терапии GLP‑1, когда аппетит стал меньше",
+    "path": "articles/glp1-net-appetita-ratsion.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание",
+    "description": "При снижении аппетита начните с небольших порций еды, которую хорошо переносите, и добавьте подходящий источник белка. Если несколько дней подряд едите заметно меньше или появилась…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/glp1-net-appetita-ratsion.html",
+    "destination": "https://bariatria.pro/nutrition-on-glp1-therapy",
+    "utm": "https://bariatria.pro/nutrition-on-glp1-therapy?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-net-appetita-ratsion",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/managing-side-effects-diet"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Тошнота на терапии GLP‑1. Когда записать симптом, а когда обращаться за помощью",
+    "path": "articles/glp1-toshnota-kogda-obrashchatsya.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Самочувствие",
+    "description": "При сильной, непрекращающейся боли в животе сразу обращайтесь за неотложной помощью, особенно если боль отдаёт в спину. Если рвота повторяется или жидкость не удерживается, нужна…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/glp1-toshnota-kogda-obrashchatsya.html",
+    "destination": "https://bariatria.pro/toshnota-na-glp1",
+    "utm": "https://bariatria.pro/toshnota-na-glp1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-toshnota-kogda-obrashchatsya",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/managing-side-effects-diet",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Как пить на терапии GLP‑1, если почти не хочется",
+    "path": "articles/glp1-kak-pit-pri-snizhenii-appetita.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питьё",
+    "description": "Распределите питьё на привычные моменты дня и принимайте жидкость небольшими порциями, если так легче. Если жидкость не удерживается, мочи заметно меньше или кружится голова при…",
+    "canonical": "https://bariatria.pro/tpost/practical-glp1-kak-pit-pri-snizhenii-appetita",
+    "destination": "https://bariatria.pro/tpost/practical-glp1-kak-pit-pri-snizhenii-appetita",
+    "utm": "https://bariatria.pro/tpost/practical-glp1-kak-pit-pri-snizhenii-appetita?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-kak-pit-pri-snizhenii-appetita",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.nhs.uk/conditions/dehydration/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что делать при запоре на терапии GLP‑1",
+    "path": "articles/glp1-zapor-chto-zapisat.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Самочувствие",
+    "description": "При умеренном запоре проверьте, изменились ли питьё, питание и движение. Если запор сохраняется или повторяется, поговорите с врачом или фармацевтом. При постоянной или сильной боли в…",
+    "canonical": "https://bariatria.pro/tpost/glp1-constipation",
+    "destination": "https://bariatria.pro/tpost/glp1-constipation",
+    "utm": "https://bariatria.pro/tpost/glp1-constipation?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-zapor-chto-zapisat",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/managing-side-effects-diet",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что делать, если пропустили инъекцию GLP‑1",
+    "path": "articles/glp1-propusk-inektsii.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Лекарства",
+    "description": "Проверьте раздел о пропущенной дозе в инструкции именно к вашему препарату и форме выпуска. Если пропущено несколько введений или ситуация неясна, согласуйте дальнейшие действия с…",
+    "canonical": "https://bariatria.pro/tpost/glp1-missed-dose",
+    "destination": "https://bariatria.pro/tpost/glp1-missed-dose",
+    "utm": "https://bariatria.pro/tpost/glp1-missed-dose?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-propusk-inektsii",
+    "citations": [
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b&type=display",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.pdf"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что показать врачу, если вес на терапии GLP‑1 перестал снижаться",
+    "path": "articles/glp1-ves-stoit-na-lechenii.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Динамика",
+    "description": "Возьмите динамику веса за несколько недель, записи о переносимости и фактическую схему лечения. Попросите врача оценить, как меняются цели и имеет ли смысл что-то корректировать.…",
+    "canonical": "https://bariatria.pro/tpost/practical-glp1-ves-stoit-na-lechenii",
+    "destination": "https://bariatria.pro/tpost/practical-glp1-ves-stoit-na-lechenii",
+    "utm": "https://bariatria.pro/tpost/practical-glp1-ves-stoit-na-lechenii?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-ves-stoit-na-lechenii",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что обсудить перед терапией GLP‑1 после бариатрии",
+    "path": "articles/glp1-posle-bariatricheskoy-operatsii.html",
+    "category": "Терапия GLP‑1",
+    "topic": "После бариатрии",
+    "description": "Сообщите назначившему врачу вид и дату операции, покажите выписку и свежие анализы. Важно заранее согласовать, кто следит за питанием, питьём, переносимостью и риском дефицитов во…",
+    "canonical": "https://bariatria.pro/tpost/practical-glp1-posle-bariatricheskoy-operatsii",
+    "destination": "https://bariatria.pro/tpost/practical-glp1-posle-bariatricheskoy-operatsii",
+    "utm": "https://bariatria.pro/tpost/practical-glp1-posle-bariatricheskoy-operatsii?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-posle-bariatricheskoy-operatsii",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery",
+      "https://bomss.org/bomss-post-bariatric-surgery-nutritional-guidance-for-gps/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Что сказать об уколах GLP‑1 перед операцией или эндоскопией",
+    "path": "articles/glp1-pered-operatsiey-ili-endoskopiey.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Процедуры",
+    "description": "Сообщите о препарате анестезиологу и команде, которая проводит процедуру, ещё при записи. Попросите письменный план подготовки и действуйте по нему. Решение о продолжении или временном…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/articles/glp1-pered-operatsiey-ili-endoskopiey.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-pered-operatsiey-ili-endoskopiey",
+    "citations": [
+      "https://madeforthismoment.asahq.org/preparing-for-surgery/risks/drugs-diabetes-weight-loss/",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b&type=display",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.pdf"
+    ],
+    "canonical_basis": "separate resource; no equivalent standalone source confirmed"
+  },
+  {
+    "title": "Что взять на контрольный приём по GLP‑1 и как подготовить сводку",
+    "path": "articles/glp1-list-i-svodka-k-priemu.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Приём",
+    "description": "Возьмите список препаратов, даты инъекций и изменений, динамику веса и конкретные вопросы. Добавьте записи о переносимости, питье и питании, если это повлияло на самочувствие. Для…",
+    "canonical": "https://bariatria.pro/tpost/practical-glp1-list-i-svodka-k-priemu",
+    "destination": "https://bariatria.pro/tpost/practical-glp1-list-i-svodka-k-priemu",
+    "utm": "https://bariatria.pro/tpost/practical-glp1-list-i-svodka-k-priemu?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-list-i-svodka-k-priemu",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery"
+    ],
+    "canonical_basis": "exact title in previously verified source map"
+  }
+]
