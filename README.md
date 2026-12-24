@@ -1,6 +1,6 @@
 # Экспертная научно-образовательная библиотека
 
-206 материалов проекта Артёма Пятыгина: 37 — повседневное здоровье и диагностика, 23 — бариатрия, 146 — GLP‑1 и метаболическое здоровье. 41 разбор исследований GLP‑1, отдельные разделы физиологии инкретинов, доказательной медицины, питания, эргономики и нутритивного контроля после операции.
+214 материалов проекта Артёма Пятыгина: 39 — повседневное здоровье и диагностика, 24 — бариатрия, 151 — GLP‑1 и метаболическое здоровье. 41 разбор исследований GLP‑1, отдельные разделы физиологии инкретинов, доказательной медицины, питания, эргономики и нутритивного контроля после операции.
 
 [Открыть библиотеку](https://perseo86surgut-dev.github.io/expert-science-library/) · [Основной сайт](https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=readme)
 
@@ -257,3 +257,14 @@
 - [Harmony Outcomes: альбиглутид и сердечно-сосудистые события](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-harmony.html)
 - [EXSCEL: эксенатид и сердечно-сосудистые исходы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-exscel.html)
 - [ELIXA: ликсисенатид после острого коронарного синдрома](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-elixa.html)
+
+## Персональное сопровождение и питание
+
+- [Почему терапия GLP‑1 — не только препарат: роль персонального сопровождения](https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-team.html)
+- [Персональный рацион на GLP‑1: почему просто есть меньше — недостаточная стратегия](https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-personal-menu.html)
+- [Разовая консультация или сопровождение на GLP‑1: что даёт повторная встреча](https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-follow-up.html)
+- [Как выбрать специалиста для сопровождения GLP‑1: семь вопросов до начала работы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-how-to-choose.html)
+- [GLP‑1 при диабете 2-го типа: как согласовать питание со специалистами](https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-diabetes-coordination.html)
+- [Персональный рацион или готовое меню из интернета: что показало Food4Me](https://perseo86surgut-dev.github.io/expert-science-library/care-personal-vs-template.html)
+- [Работают ли консультации диетолога? Разбор 26 рандомизированных исследований](https://perseo86surgut-dev.github.io/expert-science-library/care-dietetic-evidence.html)
+- [Персональное питание после бариатрии: почему сопровождение важно и спустя годы](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-care-long-term.html)

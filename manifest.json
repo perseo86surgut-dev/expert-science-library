@@ -3091,5 +3091,125 @@
       "https://pubmed.ncbi.nlm.nih.gov/26630143/"
     ],
     "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Почему терапия GLP‑1 — не только препарат: роль персонального сопровождения",
+    "path": "glp1-care-team.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Кто отвечает за назначение лекарства, питание и обратную связь, и как связать их в единый план.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-team.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-care-team",
+    "citations": [
+      "https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Персональный рацион на GLP‑1: почему просто есть меньше — недостаточная стратегия",
+    "path": "glp1-care-personal-menu.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Как специалист адаптирует питание к переносимости, распорядку дня и индивидуальным потребностям.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-personal-menu.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-care-personal-menu",
+    "citations": [
+      "https://diabetesjournals.org/docm-care/article/doi/10.2337/doci25-0008/164233/Pharmacologic-Treatment-of-Obesity-in-Adultsi",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Разовая консультация или сопровождение на GLP‑1: что даёт повторная встреча",
+    "path": "glp1-care-follow-up.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Как устроить цикл наблюдения без избыточного контроля, обязательных платных пакетов и обещаний.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-follow-up.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-care-follow-up",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/chapter/Planning-and-delivering-overweight-and-obesity-services-and-interventions",
+      "https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Как выбрать специалиста для сопровождения GLP‑1: семь вопросов до начала работы",
+    "path": "glp1-care-how-to-choose.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Проверяем компетенции, границы ответственности, конфиденциальность и реалистичность обещаний.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-how-to-choose.html",
+    "destination": "https://bariatria.pro/about",
+    "utm": "https://bariatria.pro/about?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-care-how-to-choose",
+    "citations": [
+      "https://www.who.int/news-room/questions-and-answers/item/obesity-glp-1-therapies",
+      "https://www.nice.org.uk/guidance/ng246/chapter/Discussing-results-and-referral"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "GLP‑1 при диабете 2-го типа: как согласовать питание со специалистами",
+    "path": "glp1-care-diabetes-coordination.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Почему нутритивный план и медицинское наблюдение должны учитывать друг друга.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-care-diabetes-coordination.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-care-diabetes-coordination",
+    "citations": [
+      "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932",
+      "https://diabetesjournals.org/docm-care/article/doi/10.2337/doci25-0008/164233/Pharmacologic-Treatment-of-Obesity-in-Adultsi"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Персональный рацион или готовое меню из интернета: что показало Food4Me",
+    "path": "care-personal-vs-template.html",
+    "category": "Повседневное здоровье",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Научные данные о персонализации питания и границы универсальных выводов.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/care-personal-vs-template.html",
+    "destination": "https://bariatria.pro/library",
+    "utm": "https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=care-personal-vs-template",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/27524815/",
+      "https://pubmed.ncbi.nlm.nih.gov/28826840/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Работают ли консультации диетолога? Разбор 26 рандомизированных исследований",
+    "path": "care-dietetic-evidence.html",
+    "category": "Повседневное здоровье",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Что действительно известно об индивидуальном консультировании и чего нельзя обещать человеку.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/care-dietetic-evidence.html",
+    "destination": "https://bariatria.pro/about",
+    "utm": "https://bariatria.pro/about?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=care-dietetic-evidence",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/28826840/",
+      "https://pubmed.ncbi.nlm.nih.gov/27524815/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Персональное питание после бариатрии: почему сопровождение важно и спустя годы",
+    "path": "bariatric-care-long-term.html",
+    "category": "Бариатрия",
+    "topic": "Персональное сопровождение и питание",
+    "description": "Как связать повседневный рацион, ежегодную медицинскую оценку и долгосрочные изменения.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/bariatric-care-long-term.html",
+    "destination": "https://bariatria.pro/library",
+    "utm": "https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=bariatric-care-long-term",
+    "citations": [
+      "https://bomss.org/bomss-gp-consultation-guide-for-post-bariatric-surgery-annual-reviews/",
+      "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
   }
 ]
