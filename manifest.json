@@ -1909,5 +1909,176 @@
       "https://pubmed.ncbi.nlm.nih.gov/37952131/"
     ],
     "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "STEP 2: семаглутид при ожирении и диабете 2-го типа",
+    "path": "glp1-study-step2.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Почему наличие диабета имеет значение при интерпретации результатов исследований семаглутида.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step2.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-step2",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/33667417/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-2: тирзепатид у людей с диабетом 2-го типа",
+    "path": "glp1-study-sm2.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Особенности плацебо-контролируемого исследования тирзепатида при сочетании ожирения и диабета.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm2.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-sm2",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/37385275/",
+      "https://pubmed.ncbi.nlm.nih.gov/33667417/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "STEP 5: два года наблюдения при лечении семаглутидом",
+    "path": "glp1-study-step5.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Что исследование длительностью 104 недели позволяет сказать об устойчивости эффекта.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step5.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-step5",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/36216945/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-3: что изучали после программы изменения образа жизни",
+    "path": "glp1-study-sm3.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Как вводная фаза влияет на интерпретацию рандомизированного испытания.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm3.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-sm3",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/37840095/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SUMMIT: тирзепатид и сердечная недостаточность при ожирении",
+    "path": "glp1-study-summit.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Чем отличаются клинические события и показатели самочувствия при сердечной недостаточности.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-summit.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-summit",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/39555826/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SOUL: пероральный семаглутид и сердечно-сосудистый риск",
+    "path": "glp1-study-soul.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Абсолютная частота событий и отношение рисков в исследовании диабета 2-го типа.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-soul.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-soul",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/40162642/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "ESSENCE: семаглутид при метаболическом стеатогепатите и фиброзе",
+    "path": "glp1-study-essence.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Промежуточные результаты третьей фазы и отличие гистологических исходов от клинических событий.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-essence.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-essence",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/40305708/",
+      "https://pubmed.ncbi.nlm.nih.gov/41201884/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "Сидение без перерывов и глюкоза после еды: эксперимент Dunstan",
+    "path": "work-study-sitting.html",
+    "category": "Повседневное здоровье",
+    "topic": "Исследования здоровья при работе за компьютером",
+    "description": "Что кратковременный перекрёстный эксперимент позволяет сказать о перерывах в сидячей работе.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/work-study-sitting.html",
+    "destination": "https://bariatria.pro/health",
+    "utm": "https://bariatria.pro/health?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=work-study-sitting",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/22374636/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "Прерывать сидение или тренироваться: исследование при диабете 2-го типа",
+    "path": "work-study-exercise.html",
+    "category": "Повседневное здоровье",
+    "topic": "Исследования здоровья при работе за компьютером",
+    "description": "Малое перекрёстное исследование повседневного движения и структурированного упражнения.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/work-study-exercise.html",
+    "destination": "https://bariatria.pro/health",
+    "utm": "https://bariatria.pro/health?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=work-study-exercise",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/27904925/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "Недосып и энергетический обмен: эксперимент с продлением сна",
+    "path": "work-study-sleep.html",
+    "category": "Повседневное здоровье",
+    "topic": "Исследования здоровья при работе за компьютером",
+    "description": "Что измеряли при улучшении сна в домашних условиях и почему это не диета.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/work-study-sleep.html",
+    "destination": "https://bariatria.pro/health",
+    "utm": "https://bariatria.pro/health?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=work-study-sleep",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/35129580/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "HbA1c и дефицит железа: почему результаты могут расходиться",
+    "path": "lab-hba1c-iron.html",
+    "category": "Повседневное здоровье",
+    "topic": "Лабораторная диагностика",
+    "description": "Как свойства эритроцитов влияют на интерпретацию гликированного гемоглобина.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/lab-hba1c-iron.html",
+    "destination": "https://bariatria.pro/health",
+    "utm": "https://bariatria.pro/health?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=lab-hba1c-iron",
+    "citations": [
+      "https://ngsp.org/factors.asp"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "Ферритин при воспалении: почему одного анализа недостаточно",
+    "path": "lab-ferritin-inflammation.html",
+    "category": "Повседневное здоровье",
+    "topic": "Лабораторная диагностика",
+    "description": "Интерпретация запасов железа с учётом воспаления и насыщения трансферрина.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/lab-ferritin-inflammation.html",
+    "destination": "https://bariatria.pro/health",
+    "utm": "https://bariatria.pro/health?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=lab-ferritin-inflammation",
+    "citations": [
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK569877/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
   }
 ]

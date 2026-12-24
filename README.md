@@ -1,6 +1,6 @@
 # Экспертная научно-образовательная библиотека
 
-124 материала проекта Артёма Пятыгина: 20 — повседневное здоровье, 15 — бариатрия, 89 — GLP‑1. В том числе 6 новых руководств для работающих за компьютером и 12 разборов первичных клинических исследований.
+136 материалов проекта Артёма Пятыгина: 25 — повседневное здоровье, 15 — бариатрия, 96 — GLP‑1. В том числе 6 новых руководств для работающих за компьютером и 19 разборов клинических исследований GLP‑1, 3 обзора исследований сна и движения, 2 материала о лабораторной диагностике.
 
 [Открыть библиотеку](https://perseo86surgut-dev.github.io/expert-science-library/) · [Основной сайт](https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=readme)
 
@@ -140,3 +140,18 @@
 - [SURMOUNT-1: длительное наблюдение при предиабете](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-pre.html)
 - [Почему нельзя напрямую сравнивать проценты STEP 1 и SURMOUNT-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-compare.html)
 - [Как читать таблицы нежелательных явлений в исследованиях GLP‑1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-safety.html)
+
+## Дополнительные исследования GLP‑1, здоровье IT и лабораторная диагностика
+
+- [STEP 2: семаглутид при ожирении и диабете 2-го типа](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step2.html)
+- [SURMOUNT-2: тирзепатид у людей с диабетом 2-го типа](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm2.html)
+- [STEP 5: два года наблюдения при лечении семаглутидом](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step5.html)
+- [SURMOUNT-3: что изучали после программы изменения образа жизни](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm3.html)
+- [SUMMIT: тирзепатид и сердечная недостаточность при ожирении](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-summit.html)
+- [SOUL: пероральный семаглутид и сердечно-сосудистый риск](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-soul.html)
+- [ESSENCE: семаглутид при метаболическом стеатогепатите и фиброзе](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-essence.html)
+- [Сидение без перерывов и глюкоза после еды: эксперимент Dunstan](https://perseo86surgut-dev.github.io/expert-science-library/work-study-sitting.html)
+- [Прерывать сидение или тренироваться: исследование при диабете 2-го типа](https://perseo86surgut-dev.github.io/expert-science-library/work-study-exercise.html)
+- [Недосып и энергетический обмен: эксперимент с продлением сна](https://perseo86surgut-dev.github.io/expert-science-library/work-study-sleep.html)
+- [HbA1c и дефицит железа: почему результаты могут расходиться](https://perseo86surgut-dev.github.io/expert-science-library/lab-hba1c-iron.html)
+- [Ферритин при воспалении: почему одного анализа недостаточно](https://perseo86surgut-dev.github.io/expert-science-library/lab-ferritin-inflammation.html)
