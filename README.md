@@ -1,18 +1,16 @@
 # Экспертная научно-образовательная библиотека
 
-45 редакционных материалов проекта Артёма Пятыгина: 20 — повседневное здоровье, 15 — бариатрия, 10 — GLP‑1.
+112 материалов проекта Артёма Пятыгина: 20 — повседневное здоровье, 15 — бариатрия, 77 — GLP‑1. В том числе 6 новых руководств для работающих за компьютером.
 
 [Открыть библиотеку](https://perseo86surgut-dev.github.io/expert-science-library/) · [Основной сайт](https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=readme)
 
-## Принципы
+## Редакционная политика
 - Только образование, без торговли, регистрации и сбора данных.
-- Источники сохранены из редакционного архива от 16.12.2026; авторская принадлежность указана проекту, новая индивидуальная медицинская рецензия не заявляется.
-- Для совпадающих заголовков из проверенной карты опубликованного сайта — canonical без UTM на оригинал; для остальных — собственный адрес, тематический переход отдельно.
-- Предварительные ссылки на оригиналы взяты из аудита от 24.12.2026; независимая повторная проверка всех целей и источников не завершена.
-- Статические HTML, CSS и локальный поиск; без сторонних скриптов и сборки.
-- Обновления публиковать одной партией с проверкой ссылок, источников и canonical.
-- Метрики переходов: utm_source=github, utm_medium=referral, utm_campaign=expert_science_library, utm_content=slug.
-- Sitemap содержит только собственные канонические URL. Robots для project Pages определяется в корне хоста.
+- Расширение 24.12.2026: перенос 61 полных открытых редакционных материалов bariatria.pro и 6 новых образовательных руководств. Индивидуальная медицинская рецензия нового выпуска не заявляется.
+- Canonical на совпадающую отдельную публикацию из проверенной карты источника, в остальных случаях собственный адрес. UTM отдельно от canonical.
+- Ссылки на источники перенесены из публикаций; независимая проверка всех внешних целей не завершена.
+- Статические HTML/CSS, локальный поиск, без сторонних скриптов и дополнительной сборки.
+- Sitemap содержит только собственные канонические URL.
 
 ## Материалы
 - [Как наладить режим сна, если засыпаете в разное время](https://perseo86surgut-dev.github.io/expert-science-library/articles/naladit-rezhim-sna.html)
@@ -60,3 +58,70 @@
 - [Что обсудить перед терапией GLP‑1 после бариатрии](https://perseo86surgut-dev.github.io/expert-science-library/articles/glp1-posle-bariatricheskoy-operatsii.html)
 - [Что сказать об уколах GLP‑1 перед операцией или эндоскопией](https://perseo86surgut-dev.github.io/expert-science-library/articles/glp1-pered-operatsiey-ili-endoskopiey.html)
 - [Что взять на контрольный приём по GLP‑1 и как подготовить сводку](https://perseo86surgut-dev.github.io/expert-science-library/articles/glp1-list-i-svodka-k-priemu.html)
+- [Когда обсуждают медикаментозное лечение ожирения](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g01.html)
+- [Семаглутид и тирзепатид: что именно сравнивает врач](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g02.html)
+- [Первая неделя: что подготовить для контроля лечения](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g03.html)
+- [Понос и рвота: какие данные нужны врачу](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g04.html)
+- [Боль в животе на фоне терапии: куда обращаться](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g05.html)
+- [Перерыв и возобновление: что согласовать](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g06.html)
+- [Обезвоживание на терапии: когда одного дневника мало](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g07.html)
+- [Диабет и другая сахароснижающая терапия](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g08.html)
+- [Беременность, её планирование и лактация](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g09.html)
+- [Препарат из объявлений: как распознать риск подделки](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g10.html)
+- [Что обсуждать, если препарат планируют отменить](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g11.html)
+- [Переход между препаратами: что врачу важно знать](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g12.html)
+- [Как поддерживать мышечную функцию во время лечения](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g13.html)
+- [Привычки питания, если отношение к еде меняется](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g15.html)
+- [Рефлюкс и дискомфорт после еды на терапии](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g16.html)
+- [Что считать результатом, кроме цифры на весах](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g17.html)
+- [Когда обсуждают лекарства, операцию или последовательность](https://perseo86surgut-dev.github.io/expert-science-library/glp1-clinic-guide-g18.html)
+- [GLP‑1 перед наркозом или седацией. Что спросить у клиники?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-g1.html)
+- [Как перевозить шприц-ручку GLP‑1 в дороге](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-g2.html)
+- [На GLP‑1 к концу недели снова хочется есть. Что записать?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-g3.html)
+- [Что ВОЗ, EASO и Obesity Canada рекомендуют по GLP‑1 при ожирении](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m01.html)
+- [Как сохранить полноценное питание и мышечную функцию на GLP‑1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m02.html)
+- [GLP‑1 при диабете 2 типа. Что уточнить, если вы уже принимаете другие лекарства](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m03.html)
+- [Лекарства до и после бариатрической операции. Что предлагает обсудить IFSO](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m04.html)
+- [Почему перед наркозом на GLP‑1 клиники могут давать разные инструкции](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m05.html)
+- [На терапии GLP‑1 внезапно ухудшилось зрение. Что делать?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-p03.html)
+- [Апноэ сна, ожирение и тирзепатид. Можно ли прекратить пользоваться СИПАП?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-p04.html)
+- [GLP‑1, сердце и почки. Что означает «польза доказана»?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-s03.html)
+- [Куда убирать использованные иглы и одноразовые ручки GLP‑1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-s04.html)
+- [Ручка протекла или укол получился не полностью. Что делать?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-coverage-pen-incomplete.html)
+- [Алкоголь на семаглутиде и тирзепатиде. Что важно знать](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp1-alcohol-guide.html)
+- [Выпадают волосы на семаглутиде или тирзепатиде. Что проверить?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp1-hair-loss.html)
+- [Подозреваете побочную реакцию на GLP‑1. Что сообщить врачу и Росздравнадзору?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp1-report-side-effect.html)
+- [После укола семаглутида или тирзепатида появилось красное пятно. Что делать?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-local-redness.html)
+- [На GLP‑1 темнеет в глазах при вставании. Что проверить, если я принимаю таблетки от давления?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-dizzy-standing.html)
+- [На фоне GLP‑1 изменилось настроение. Что делать и что показали проверки безопасности?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-mood-changes.html)
+- [Семаглутид в таблетках и левотироксин назначены натощак. Как совместить их утром?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-oral-thyroxine.html)
+- [Принимаю GLP‑1 и инсулин. Тошнит, болит живот. Когда проверяют кетоны?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-insulin-ketones.html)
+- [Узел щитовидной железы и GLP‑1. Что спросить у врача перед началом?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-thyroid-nodule.html)
+- [Где искать официальную инструкцию именно к моей ручке или таблеткам?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-exact-leaflet.html)
+- [Как написать врачу о симптоме на GLP‑1, чтобы быстрее получить ответ?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-glp-message-doctor.html)
+- [Кажется, я дважды сделал укол семаглутида или тирзепатида. Что теперь?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-double-dose.html)
+- [На семаглутиде повышена липаза, но живот не болит. Это панкреатит?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-lipase.html)
+- [На семаглутиде сердце колотится в покое. Что записать и когда обращаться?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-palpitations.html)
+- [После начала семаглутида болит голова. За чем следить?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-headache.html)
+- [На УЗИ нашли камни в желчном пузыре. Можно ли начинать GLP‑1?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-gallstones.html)
+- [У меня СПКЯ. Для какой цели врач может предложить GLP‑1?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-pcos.html)
+- [В заключении УЗИ написали «жировая печень». Значит ли это, что мне нужен семаглутид?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-fatty-liver.html)
+- [На GLP‑1 вернулся страх есть. Что делать, если раньше было расстройство пищевого поведения?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-ed-relapse.html)
+- [Маме за 65, на GLP‑1 она заметно меньше ест и слабее ходит. Что обсудить с врачом?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-older-adult-frailty.html)
+- [Я на GLP‑1, а врач назначил преднизолон. Нужно ли чаще проверять сахар?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-r30-glp-steroids.html)
+- [Отключили электричество. Можно ли использовать ручку GLP‑1 из холодильника?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-storage-power.html)
+- [Боюсь иглы и откладываю первые уколы GLP‑1. Как попросить помощи?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-needle-fear.html)
+- [Есть диабетическая ретинопатия. Как спланировать осмотр глаз при начале GLP‑1?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-retina-monitoring.html)
+- [На GLP‑1 и инсулине возвращаюсь к тренировкам. Что обсудить о сахаре?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-exercise-insulin.html)
+- [На GLP‑1 наедаюсь после нескольких ложек, и это не проходит. Когда проверяют желудок?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-early-satiety.html)
+- [На семаглутиде еда стала горчить. Как разобраться с изменением вкуса?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-taste-change.html)
+- [После GLP‑1 появилась отрыжка с неприятным запахом. Что записать и когда идти к врачу?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-belching.html)
+- [Мне начинают диализ. Что уточнить о GLP‑1 у нефролога и эндокринолога?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-dialysis.html)
+- [Мы с близким получаем один препарат. Можно ли пользоваться одной ручкой GLP‑1?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-shared-pen.html)
+- [Ночью датчик глюкозы показывает низкий сахар на GLP‑1. Когда нужен глюкометр?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-close-glp-sensor-low.html)
+- [GLP‑1 и сидячая работа: когда стоит обсудить лечение с врачом](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-evaluation.html)
+- [Работа за компьютером: как уменьшить длинные периоды сидения](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-movement.html)
+- [GLP‑1, ночные релизы и сон: что важно сообщить врачу](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-sleep.html)
+- [Питание на GLP‑1 во время рабочего дня за компьютером](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-nutrition.html)
+- [GLP‑1 и мышечная функция: как отслеживать работоспособность](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-muscle.html)
+- [Дневник разработчика на GLP‑1: что подготовить к контрольному приёму](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-visit.html)

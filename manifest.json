@@ -667,5 +667,1073 @@
       "https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery"
     ],
     "canonical_basis": "exact title in previously verified source map"
+  },
+  {
+    "title": "Когда обсуждают медикаментозное лечение ожирения",
+    "path": "glp1-clinic-guide-g01.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "Обсудите лечение с врачом, если вес или связанные с ним заболевания влияют на повседневную жизнь, а план питания и активности нужно дополнить. Врач оценит риски, цели и показания к…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g01",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g01",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g01?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g01",
+    "citations": [
+      "https://cr.minzdrav.gov.ru/view-cr/28_3",
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Семаглутид и тирзепатид: что именно сравнивает врач",
+    "path": "glp1-clinic-guide-g02.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Врач сравнивает конкретные препараты и формы выпуска с учётом цели лечения, сопутствующих заболеваний и переносимости. Семаглутид действует на рецептор ГПП‑1, тирзепатид — на рецепторы…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g02",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g02",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g02?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g02",
+    "citations": [
+      "https://grls.rosminzdrav.ru/grls.aspx",
+      "https://geropharm.ru/uploads/file/semavik-nekstohlp07.09.2026.pdf",
+      "https://promomed.pro/catalog/tirzetta/",
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Первая неделя: что подготовить для контроля лечения",
+    "path": "glp1-clinic-guide-g03.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "На первую неделю заведите одну короткую запись в телефоне или на бумаге. Пометьте дату начала, сколько получается пить и есть, появились ли симптомы и куда звонить, если они…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g03",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g03",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g03?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g03",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng246/resources/a-practical-guide-to-using-medicines-to-manage-overweight-and-obesity-15299628589/chapter/Prescribing-reviewing-and-stopping-tirzepatide",
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/managing-side-effects-diet",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Понос и рвота: какие данные нужны врачу",
+    "path": "glp1-clinic-guide-g04.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если рвота повторяется или жидкость не удерживается, обращайтесь за срочной медицинской помощью. При крови в рвоте, внезапной сильной боли в животе или спутанности сознания нужна…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g04",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g04",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g04?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g04",
+    "citations": [
+      "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "https://www.nhs.uk/conditions/dehydration/",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases",
+      "https://bomss.org/bomss-gp-consultation-guide-for-post-bariatric-surgery-annual-reviews/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Боль в животе на фоне терапии: куда обращаться",
+    "path": "glp1-clinic-guide-g05.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Сильная боль в животе, которая не проходит, требует неотложной оценки. Это особенно важно, если боль отдаёт в спину или сопровождается рвотой. Не ждите планового визита и сообщите…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g05",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g05",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g05?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g05",
+    "citations": [
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases",
+      "https://www.nhs.uk/symptoms/stomach-ache/",
+      "https://bomss.org/clinical-resources/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Перерыв и возобновление: что согласовать",
+    "path": "glp1-clinic-guide-g06.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "После перерыва в приёме ГПП‑1 или ГПП‑1/ГИП согласуйте возобновление с назначившим врачом, прежде чем использовать прежнюю дозу. Для решения нужны точные даты, форма препарата, причина…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g06",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g06",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g06?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g06",
+    "citations": [
+      "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/tablets-and-medication/glp-1",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "https://www.nice.org.uk/guidance/ng246/resources/a-practical-guide-to-using-medicines-to-manage-overweight-and-obesity-15299628589/chapter/Prescribing-reviewing-and-stopping-tirzepatide",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Обезвоживание на терапии: когда одного дневника мало",
+    "path": "glp1-clinic-guide-g07.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если вы стали мочиться заметно реже, моча потемнела или головокружение после вставания не проходит, обратитесь за срочной медицинской оценкой. При спутанности, трудности пробуждения…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g07",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g07",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g07?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g07",
+    "citations": [
+      "https://www.nhs.uk/conditions/dehydration/",
+      "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/managing-side-effects-diet"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Диабет и другая сахароснижающая терапия",
+    "path": "glp1-clinic-guide-g08.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "До начала или изменения терапии ГПП‑1 покажите врачу список всех сахароснижающих препаратов. При сочетании с инсулином или производными сульфонилмочевины может увеличиться риск…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g08",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g08",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g08?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g08",
+    "citations": [
+      "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/tablets-and-medication/glp-1",
+      "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose",
+      "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose/severe",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Беременность, её планирование и лактация",
+    "path": "glp1-clinic-guide-g09.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если вы планируете беременность, заранее сообщите врачу о терапии ГПП‑1 или ГПП‑1/ГИП. Договоритесь, когда прекратить препарат и каким будет план на это время. Если беременность уже…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g09",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g09",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g09?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g09",
+    "citations": [
+      "https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know",
+      "https://tirzetta.com/instruction/",
+      "https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know",
+      "https://geropharm.ru/uploads/file/semavik-nekstohlp07.09.2026.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Препарат из объявлений: как распознать риск подделки",
+    "path": "glp1-clinic-guide-g10.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Если вы получили средство для инъекций из объявления и происхождение нельзя подтвердить, отложите применение и свяжитесь с назначившим врачом или фармацевтом. Для проверки нужны полное…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g10",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g10",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g10?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g10",
+    "citations": [
+      "https://www.who.int/ru/news/item/19-06-2024-medical-product-alert-n-2-2024--falsified-ozempic-%28semaglutide%29",
+      "https://grls.rosminzdrav.ru/grls.aspx",
+      "https://roszdravnadzor.gov.ru/services/lssearch",
+      "https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Что обсуждать, если препарат планируют отменить",
+    "path": "glp1-clinic-guide-g11.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "До отмены препарата согласуйте с назначившим врачом, что будете отслеживать, когда состоится контроль и что станет поводом связаться раньше. Если препарат используется и при диабете,…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g11",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g11",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g11?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g11",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+      "https://pubmed.ncbi.nlm.nih.gov/35441470/",
+      "https://pubmed.ncbi.nlm.nih.gov/38078870/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Переход между препаратами: что врачу важно знать",
+    "path": "glp1-clinic-guide-g12.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "Если обсуждаете смену препарата, принесите точное название и форму нынешнего средства, запишите время последнего приёма или инъекции и объясните, чего хотите добиться переходом.…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g12",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g12",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g12?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g12",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b&type=display"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Как поддерживать мышечную функцию во время лечения",
+    "path": "glp1-clinic-guide-g13.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание и мышечная функция",
+    "description": "Если на терапии вес снижается, обратите внимание на то, как даются обычные движения. Для поддержки мышц важны и достаточное питание, и подходящая силовая нагрузка. Если аппетит сильно…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g13",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g13",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g13?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g13",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/food-and-nutrition"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Привычки питания, если отношение к еде меняется",
+    "path": "glp1-clinic-guide-g15.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание и мышечная функция",
+    "description": "На терапии GLP‑1 аппетит и интерес к еде могут измениться. Если из-за этого вы всё чаще пропускаете еду, ограничиваете себя из страха набрать вес или избегаете встреч, где будут есть…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g15",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g15",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g15?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g15",
+    "citations": [
+      "https://www.obesityaction.org/resources/glp1s-and-food/",
+      "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Рефлюкс и дискомфорт после еды на терапии",
+    "path": "glp1-clinic-guide-g16.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если после еды на терапии GLP‑1 появились жжение за грудиной, кислый привкус или ощущение, что содержимое желудка поднимается к горлу, отметьте связь с едой и сообщите об этом врачу,…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g16",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g16",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g16?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g16",
+    "citations": [
+      "https://www.guysandstthomas.nhs.uk/health-information/dietary-advice-people-taking-weight-loss-medicines/managing-side-effects-diet",
+      "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+      "https://www.nhs.uk/conditions/heart-attack/",
+      "https://www.gov.uk/government/news/mhra-updates-guidance-for-glp-1-prescribers-and-patients"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Что считать результатом, кроме цифры на весах",
+    "path": "glp1-clinic-guide-g17.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "Чтобы понять, помогает ли лечение, сравнивайте вес вместе с целью, которую вы согласовали с врачом. Например, стало ли легче подниматься по лестнице, улучшились ли показатели глюкозы,…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g17",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g17",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g17?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g17",
+    "citations": [
+      "https://www.nature.com/articles/s41591-024-03095-3",
+      "https://obesitycanada.ca/healthcare-professionals/adult-clinical-practice-guideline/",
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Когда обсуждают лекарства, операцию или последовательность",
+    "path": "glp1-clinic-guide-g18.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если обсуждаете лечение ожирения, начните с двух вопросов к врачу. Какие варианты подходят при вашем состоянии и как будет устроено наблюдение при каждом из них? Лекарства и операция…",
+    "canonical": "https://bariatria.pro/tpost/clinic-guide-g18",
+    "destination": "https://bariatria.pro/tpost/clinic-guide-g18",
+    "utm": "https://bariatria.pro/tpost/clinic-guide-g18?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-clinic-guide-g18",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+      "https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery/potential-candidates",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK481901/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "GLP‑1 перед наркозом или седацией. Что спросить у клиники?",
+    "path": "glp1-editorial-guide-g1.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "Сообщите анестезиологу и команде процедуры о препарате при записи. Попросите единый письменный план лечения, еды и питья. Если вам дали разные указания, попросите клинику согласовать…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-g1",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-g1",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-g1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-g1",
+    "citations": [
+      "https://link.springer.com/article/10.1007/s00464-024-11263-2",
+      "https://pubmed.ncbi.nlm.nih.gov/39781571/",
+      "https://www.gov.uk/drug-safety-update/glp-1-and-dual-gip-slash-glp-1-receptor-agonists-potential-risk-of-pulmonary-aspiration-during-general-anaesthesia-or-deep-sedation"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Как перевозить шприц-ручку GLP‑1 в дороге",
+    "path": "glp1-editorial-guide-g2.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Перед поездкой проверьте условия хранения именно для вашей упаковки. Сверьте температуру, допустимое время вне холодильника и дату окончания использования. Если ручка замёрзла,…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-g2",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-g2",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-g2?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-g2",
+    "citations": [
+      "https://semavic.ru/manual/",
+      "https://tirzetta.com/instruction/",
+      "https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На GLP‑1 к концу недели снова хочется есть. Что записать?",
+    "path": "glp1-editorial-guide-g3.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание и мышечная функция",
+    "description": "Если голод вернулся перед очередной инъекцией, по одному такому дню нельзя судить об эффективности лечения. Сохраните назначенный график и соберите короткие записи, чтобы обсудить с…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-g3",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-g3",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-g3?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-g3",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12612741/",
+      "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Что ВОЗ, EASO и Obesity Canada рекомендуют по GLP‑1 при ожирении",
+    "path": "glp1-editorial-guide-m01.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "Препараты GLP‑1 могут быть частью длительного лечения ожирения у взрослых. На первом приёме стоит согласовать, зачем лечение нужно именно вам, по каким признакам вы с врачом оцените…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-m01",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-m01",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-m01?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-m01",
+    "citations": [
+      "https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity",
+      "https://s3.amazonaws.com/files.magicapp.org/guideline/6536c5ab-d6c8-4908-8a4c-0189ef096766/guideline_10807-1_0-202512011408.pdf",
+      "https://doi.org/10.1038/s41591-026-04397-4",
+      "https://doi.org/10.1503/cmaj.250502",
+      "https://www.nice.org.uk/guidance/NG246/chapter/medicines-and-surgery"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Как сохранить полноценное питание и мышечную функцию на GLP‑1",
+    "path": "glp1-editorial-guide-m02.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание и мышечная функция",
+    "description": "Если на GLP‑1 вы начали есть заметно меньше, проверьте, хватает ли вам регулярной еды и удаётся ли сохранять привычную активность. Снижение веса полезно оценивать вместе с…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m02.html",
+    "destination": "https://bariatria.pro/glp-1#editorial-guide-m02",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-m02#editorial-guide-m02",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/40450457/",
+      "https://nutrition.org/nutritional-priorities-to-support-glp-1-therapy-for-obesity/"
+    ],
+    "canonical_basis": "individual page; original is a catalog anchor"
+  },
+  {
+    "title": "GLP‑1 при диабете 2 типа. Что уточнить, если вы уже принимаете другие лекарства",
+    "path": "glp1-editorial-guide-m03.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если наряду с GLP‑1 вы принимаете инсулин или препарат сульфонилмочевины, заранее согласуйте с врачом план контроля глюкозы и действий при её снижении. Возьмите упаковки или фотографии…",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-editorial-guide-m03.html",
+    "destination": "https://bariatria.pro/glp-1#editorial-guide-m03",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-m03#editorial-guide-m03",
+    "citations": [
+      "https://doi.org/10.2337/dc27-S008",
+      "https://doi.org/10.2337/dc27-S009",
+      "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose/severe"
+    ],
+    "canonical_basis": "individual page; original is a catalog anchor"
+  },
+  {
+    "title": "Лекарства до и после бариатрической операции. Что предлагает обсудить IFSO",
+    "path": "glp1-editorial-guide-m04.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "На консультации спросите, какую задачу в вашей ситуации решит лекарственная терапия и какое место у операции в этом же плане. Лекарства могут обсуждаться до вмешательства или после…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-m04",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-m04",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-m04?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-m04",
+    "citations": [
+      "https://doi.org/10.1093/bjs/znae283",
+      "https://doi.org/10.1007/s11695-022-06332-1"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Почему перед наркозом на GLP‑1 клиники могут давать разные инструкции",
+    "path": "glp1-editorial-guide-m05.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Перед плановой процедурой сообщите команде название препарата, дату последнего приёма и симптомы. Попросите один письменный план, где согласованы лекарство, питание, питьё и контроль…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-m05",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-m05",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-m05?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-m05",
+    "citations": [
+      "https://doi.org/10.1007/s00464-024-11263-2",
+      "https://pubmed.ncbi.nlm.nih.gov/39781571/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12597468/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На терапии GLP‑1 внезапно ухудшилось зрение. Что делать?",
+    "path": "glp1-editorial-guide-p03.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "При внезапной потере зрения, появлении нового тёмного пятна или быстром ухудшении зрения обращайтесь за неотложной медицинской помощью сразу, даже если глаз не болит. Не садитесь за…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-p03",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-p03",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-p03?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-p03",
+    "citations": [
+      "https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy",
+      "https://www.gov.uk/drug-safety-update/semaglutide-wegovy-ozempic-and-rybelsus-risk-of-non-arteritic-anterior-ischemic-optic-neuropathy-naion",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
+      "https://www.nhs.uk/conditions/vision-loss/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Апноэ сна, ожирение и тирзепатид. Можно ли прекратить пользоваться СИПАП?",
+    "path": "glp1-editorial-guide-p04.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если вы лечите ожирение и используете СИПАП при апноэ сна, продолжайте назначенную терапию до пересмотра со специалистом по сну. Даже если вес снизился и храп стал тише, врач…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-p04",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-p04",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-p04?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-p04",
+    "citations": [
+      "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea",
+      "https://pubmed.ncbi.nlm.nih.gov/33704050/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "GLP‑1, сердце и почки. Что означает «польза доказана»?",
+    "path": "glp1-editorial-guide-s03.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Некоторые препараты GLP‑1 изучали не только по снижению веса, но и по сердечно-сосудистым и почечным исходам. При обсуждении лечения важны конкретный препарат, заболевание и то,…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-s03",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-s03",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-s03?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-s03",
+    "citations": [
+      "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-reduce-risk-serious-heart-problems-specifically-adults-obesity-or",
+      "https://pubmed.ncbi.nlm.nih.gov/37952131/",
+      "https://pubmed.ncbi.nlm.nih.gov/38785209/",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s038lbl.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Куда убирать использованные иглы и одноразовые ручки GLP‑1",
+    "path": "glp1-editorial-guide-s04.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Поставьте рядом с местом, где используете препарат, закрывающийся контейнер для острых отходов, устойчивый к проколу. Использованную иглу или одноразовое устройство с иглой помещайте…",
+    "canonical": "https://bariatria.pro/tpost/editorial-guide-s04",
+    "destination": "https://bariatria.pro/tpost/editorial-guide-s04",
+    "utm": "https://bariatria.pro/tpost/editorial-guide-s04?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-editorial-guide-s04",
+    "citations": [
+      "https://www.fda.gov/medical-devices/consumer-products/safely-using-sharps-needles-and-syringes-home-work-and-travel",
+      "https://www.fda.gov/medical-devices/safely-using-sharps-needles-and-syringes-home-work-and-travel/best-way-get-rid-used-needles-and-other-sharps"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Ручка протекла или укол получился не полностью. Что делать?",
+    "path": "glp1-coverage-pen-incomplete.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Если вы не уверены, сколько препарата введено, не делайте дополнительную инъекцию наугад. Запишите название и форму устройства, время и то, что показал индикатор, затем сверьтесь с…",
+    "canonical": "https://bariatria.pro/tpost/coverage-pen-incomplete",
+    "destination": "https://bariatria.pro/tpost/coverage-pen-incomplete",
+    "utm": "https://bariatria.pro/tpost/coverage-pen-incomplete?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-coverage-pen-incomplete",
+    "citations": [
+      "https://semavic.ru/manual/",
+      "https://tirzetta.com/instruction/",
+      "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/tablets-and-medication/glp-1"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Алкоголь на семаглутиде и тирзепатиде. Что важно знать",
+    "path": "glp1-glp1-alcohol-guide.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание и мышечная функция",
+    "description": "На терапии семаглутидом или тирзепатидом лучше воздержаться от алкоголя. Он может усилить тошноту и рвоту, особенно если вы и так плохо едите или пьёте. При диабете на инсулине,…",
+    "canonical": "https://bariatria.pro/tpost/glp1-alcohol-guide",
+    "destination": "https://bariatria.pro/tpost/glp1-alcohol-guide",
+    "utm": "https://bariatria.pro/tpost/glp1-alcohol-guide?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp1-alcohol-guide",
+    "citations": [
+      "https://www.nhs.uk/medicines/semaglutide/",
+      "https://www.nhs.uk/medicines/tirzepatide/",
+      "https://www.diabetes.org.uk/living-with-diabetes/eating/alcohol-and-diabetes",
+      "https://www.gov.uk/government/news/mhra-updates-guidance-for-glp-1-prescribers-and-patients",
+      "https://healthsystem.osumc.edu/pteduc/docs/HavingBariatricSurgeryBk1.pdf#page=32",
+      "https://semavic.ru/manual/",
+      "https://tirzetta.com/instruction/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Выпадают волосы на семаглутиде или тирзепатиде. Что проверить?",
+    "path": "glp1-glp1-hair-loss.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если во время лечения волосы стали заметно сильнее выпадать, запишите, когда это началось, как менялись вес, аппетит и питание. Обсудите это с назначившим врачом. Чёткие очаги,…",
+    "canonical": "https://bariatria.pro/tpost/glp1-hair-loss",
+    "destination": "https://bariatria.pro/tpost/glp1-hair-loss",
+    "utm": "https://bariatria.pro/tpost/glp1-hair-loss?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp1-hair-loss",
+    "citations": [
+      "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/glp1-drugs-and-side-effects",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Подозреваете побочную реакцию на GLP‑1. Что сообщить врачу и Росздравнадзору?",
+    "path": "glp1-glp1-report-side-effect.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "При сильной непрекращающейся боли в животе, выраженном затруднении дыхания, отёке языка или горла либо потере сознания сначала обращайтесь за экстренной помощью. Для остальных…",
+    "canonical": "https://bariatria.pro/tpost/glp1-report-side-effect",
+    "destination": "https://bariatria.pro/tpost/glp1-report-side-effect",
+    "utm": "https://bariatria.pro/tpost/glp1-report-side-effect?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp1-report-side-effect",
+    "citations": [
+      "https://roszdravnadzor.gov.ru/about/faq/25",
+      "https://www.gov.uk/government/news/mhra-updates-guidance-for-glp-1-prescribers-and-patients",
+      "https://www.nhs.uk/medicines/tirzepatide/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "После укола семаглутида или тирзепатида появилось красное пятно. Что делать?",
+    "path": "glp1-glp-local-redness.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если пятно небольшое, остаётся вокруг места укола, а дыхание и самочувствие обычные, отметьте его размер и следите, как оно меняется. Если внезапно отекли губы, язык или горло, трудно…",
+    "canonical": "https://bariatria.pro/tpost/glp-local-redness",
+    "destination": "https://bariatria.pro/tpost/glp-local-redness",
+    "utm": "https://bariatria.pro/tpost/glp-local-redness?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-local-redness",
+    "citations": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "https://www.nhs.uk/conditions/anaphylaxis/",
+      "https://www.nhs.uk/conditions/cellulitis/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На GLP‑1 темнеет в глазах при вставании. Что проверить, если я принимаю таблетки от давления?",
+    "path": "glp1-glp-dizzy-standing.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если закружилась голова, сядьте или лягте, чтобы не упасть. При повторяющихся эпизодах измерьте давление и пульс сидя, когда это безопасно, и свяжитесь с врачом. Таблетки от давления и…",
+    "canonical": "https://bariatria.pro/tpost/glp-dizzy-standing",
+    "destination": "https://bariatria.pro/tpost/glp-dizzy-standing",
+    "utm": "https://bariatria.pro/tpost/glp-dizzy-standing?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-dizzy-standing",
+    "citations": [
+      "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "https://www.nhs.uk/symptoms/fainting/",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На фоне GLP‑1 изменилось настроение. Что делать и что показали проверки безопасности?",
+    "path": "glp1-glp-mood-changes.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если после начала терапии заметно изменились настроение, сон или способность справляться с обычным днём, свяжитесь с лечащим врачом. При мыслях о причинении себе вреда нужна срочная…",
+    "canonical": "https://bariatria.pro/tpost/glp-mood-changes",
+    "destination": "https://bariatria.pro/tpost/glp-mood-changes",
+    "utm": "https://bariatria.pro/tpost/glp-mood-changes?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-mood-changes",
+    "citations": [
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp",
+      "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-april-2024",
+      "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Семаглутид в таблетках и левотироксин назначены натощак. Как совместить их утром?",
+    "path": "glp1-glp-oral-thyroxine.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Попросите лечащего врача или фармацевта составить порядок приёма обоих лекарств и указать, нужен ли контроль гормонов щитовидной железы. Покажите обе упаковки и свой обычный…",
+    "canonical": "https://bariatria.pro/tpost/glp-oral-thyroxine",
+    "destination": "https://bariatria.pro/tpost/glp-oral-thyroxine",
+    "utm": "https://bariatria.pro/tpost/glp-oral-thyroxine?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-oral-thyroxine",
+    "citations": [
+      "https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf",
+      "https://www.nhs.uk/medicines/levothyroxine/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Принимаю GLP‑1 и инсулин. Тошнит, болит живот. Когда проверяют кетоны?",
+    "path": "glp1-glp-insulin-ketones.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если на инсулине появились тошнота, рвота или боль в животе, проверьте глюкозу и кетоны по своему плану на случай болезни. При рвоте с глубоким или учащённым дыханием, сонливостью или…",
+    "canonical": "https://bariatria.pro/tpost/glp-insulin-ketones",
+    "destination": "https://bariatria.pro/tpost/glp-insulin-ketones",
+    "utm": "https://bariatria.pro/tpost/glp-insulin-ketones?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-insulin-ketones",
+    "citations": [
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-reports-of-diabetic-ketoacidosis-when-concomitant-insulin-was-rapidly-reduced-or-discontinued",
+      "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+      "https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Узел щитовидной железы и GLP‑1. Что спросить у врача перед началом?",
+    "path": "glp1-glp-thyroid-nodule.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если у вас есть узел или кому-то в семье поставили диагноз рака щитовидной железы, принесите врачу заключение УЗИ и, если возможно, точное название семейного диагноза. Особенно важно…",
+    "canonical": "https://bariatria.pro/tpost/glp-thyroid-nodule",
+    "destination": "https://bariatria.pro/tpost/glp-thyroid-nodule",
+    "utm": "https://bariatria.pro/tpost/glp-thyroid-nodule?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-thyroid-nodule",
+    "citations": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+      "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-october-2023",
+      "https://www.nhs.uk/conditions/thyroid-cancer/symptoms/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Где искать официальную инструкцию именно к моей ручке или таблеткам?",
+    "path": "glp1-glp-exact-leaflet.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Сначала перепишите с коробки торговое название, действующее вещество, форму выпуска и указанную крепость или концентрацию. Затем сопоставьте их с инструкцией к конкретному продукту.…",
+    "canonical": "https://bariatria.pro/tpost/glp-exact-leaflet",
+    "destination": "https://bariatria.pro/tpost/glp-exact-leaflet",
+    "utm": "https://bariatria.pro/tpost/glp-exact-leaflet?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-exact-leaflet",
+    "citations": [
+      "https://grls.rosminzdrav.ru/",
+      "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "https://www.nhs.uk/nhs-services/gps/what-to-ask-your-doctor/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Как написать врачу о симптоме на GLP‑1, чтобы быстрее получить ответ?",
+    "path": "glp1-glp-message-doctor.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Начало и контроль лечения",
+    "description": "Для планового сообщения используйте канал, который дала сама клиника. В первых двух строках укажите препарат, что произошло и когда началось. Если ситуация требует срочной помощи,…",
+    "canonical": "https://bariatria.pro/tpost/glp-message-doctor",
+    "destination": "https://bariatria.pro/tpost/glp-message-doctor",
+    "utm": "https://bariatria.pro/tpost/glp-message-doctor?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-glp-message-doctor",
+    "citations": [
+      "https://www.nhs.uk/nhs-services/gps/using-an-online-form-to-contact-your-gp-surgery/",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Кажется, я дважды сделал укол семаглутида или тирзепатида. Что теперь?",
+    "path": "glp1-r30-glp-double-dose.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Если введение лишней дозы возможно, свяжитесь с медицинской службой сразу, даже если чувствуете себя нормально. Возьмите упаковку и уточните, когда возвращаться к назначенной схеме.",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-double-dose",
+    "destination": "https://bariatria.pro/tpost/r30-glp-double-dose",
+    "utm": "https://bariatria.pro/tpost/r30-glp-double-dose?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-double-dose",
+    "citations": [
+      "https://www.poisoncenters.org/track/GLP-1",
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+      "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На семаглутиде повышена липаза, но живот не болит. Это панкреатит?",
+    "path": "glp1-r30-glp-lipase.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "По одной повышенной липазе без характерных симптомов панкреатит не диагностируют. Покажите бланк лечащему врачу. Если появится сильная стойкая боль в верхней части живота, обращайтесь…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-lipase",
+    "destination": "https://bariatria.pro/tpost/r30-glp-lipase",
+    "utm": "https://bariatria.pro/tpost/r30-glp-lipase?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-lipase",
+    "citations": [
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+      "https://apicr.minzdrav.gov.ru/api.ashx?id=326_3&op=GetClinrecPdf",
+      "https://www.gov.uk/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На семаглутиде сердце колотится в покое. Что записать и когда обращаться?",
+    "path": "glp1-r30-glp-palpitations.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если сердцебиение сопровождается болью в груди, одышкой или предобморочным состоянием, вызывайте экстренную помощь. Об учащении пульса в покое, которое сохраняется или повторяется,…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-palpitations",
+    "destination": "https://bariatria.pro/tpost/r30-glp-palpitations",
+    "utm": "https://bariatria.pro/tpost/r30-glp-palpitations?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-palpitations",
+    "citations": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "https://www.nhs.uk/symptoms/heart-palpitations/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "После начала семаглутида болит голова. За чем следить?",
+    "path": "glp1-r30-glp-headache.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если головная боль появилась впервые и повторяется после начала терапии, запишите, когда она возникает, и обсудите её с врачом. Внезапная чрезвычайно сильная боль, слабость в руке или…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-headache",
+    "destination": "https://bariatria.pro/tpost/r30-glp-headache",
+    "utm": "https://bariatria.pro/tpost/r30-glp-headache?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-headache",
+    "citations": [
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+      "https://www.nhs.uk/symptoms/headaches/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На УЗИ нашли камни в желчном пузыре. Можно ли начинать GLP‑1?",
+    "path": "glp1-r30-glp-gallstones.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Покажите заключение УЗИ назначающему врачу до начала лечения. Случайно обнаруженные камни и повторные приступы боли требуют разного обсуждения. При сильной боли, особенно вместе с…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-gallstones",
+    "destination": "https://bariatria.pro/tpost/r30-glp-gallstones",
+    "utm": "https://bariatria.pro/tpost/r30-glp-gallstones?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-gallstones",
+    "citations": [
+      "https://www.nhs.uk/conditions/gallstones/",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "https://base.garant.ru/411018410/c9c989f1e999992b41b30686f0032f7d/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "У меня СПКЯ. Для какой цели врач может предложить GLP‑1?",
+    "path": "glp1-r30-glp-pcos.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Уточните, какая из задач стоит сейчас: снижение веса, контроль глюкозы, коррекция нерегулярного цикла или планирование беременности. GLP‑1 при СПКЯ могут обсуждаться для контроля веса…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-pcos",
+    "destination": "https://bariatria.pro/tpost/r30-glp-pcos",
+    "utm": "https://bariatria.pro/tpost/r30-glp-pcos?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-pcos",
+    "citations": [
+      "https://www.monash.edu/medicine/mchri/pcos/guideline",
+      "https://www.monash.edu/__data/assets/pdf_file/0009/4360095/Updated-PMOS-Guideline-12-June26.pdf",
+      "https://sudact.ru/law/klinicheskie-rekomendatsii-sindrom-polikistoznykh-iaichnikov-odobreny-minzdravom/klinicheskie-rekomendatsii/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "В заключении УЗИ написали «жировая печень». Значит ли это, что мне нужен семаглутид?",
+    "path": "glp1-r30-glp-fatty-liver.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Покажите врачу УЗИ и анализы. Описание жира в печени ещё не определяет, есть ли воспаление, значимый фиброз и показания к конкретному лекарству.",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-fatty-liver",
+    "destination": "https://bariatria.pro/tpost/r30-glp-fatty-liver",
+    "utm": "https://bariatria.pro/tpost/r30-glp-fatty-liver?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-fatty-liver",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/diagnosis",
+      "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-serious-liver-disease-known-mash",
+      "https://www.ropip.ru/files/KRNGBP2024.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На GLP‑1 вернулся страх есть. Что делать, если раньше было расстройство пищевого поведения?",
+    "path": "glp1-r30-glp-ed-relapse.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Питание и мышечная функция",
+    "description": "Если вы снова пропускаете еду из страха, вызываете рвоту или чувствуете потерю контроля над едой, расскажите об этом назначившему врачу и специалисту по расстройствам пищевого…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-ed-relapse",
+    "destination": "https://bariatria.pro/tpost/r30-glp-ed-relapse",
+    "utm": "https://bariatria.pro/tpost/r30-glp-ed-relapse?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-ed-relapse",
+    "citations": [
+      "https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-recognition-and-treatment-pdf-1837582159813",
+      "https://www.nimh.nih.gov/health/publications/eating-disorders",
+      "https://pubmed.ncbi.nlm.nih.gov/42419343/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Маме за 65, на GLP‑1 она заметно меньше ест и слабее ходит. Что обсудить с врачом?",
+    "path": "glp1-r30-glp-older-adult-frailty.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если близкий на GLP‑1 стал заметно слабее, меньше ест или чаще падает, свяжитесь с лечащим врачом раньше планового визита. Расскажите, что изменилось в обычных делах и питании, вместе…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-older-adult-frailty",
+    "destination": "https://bariatria.pro/tpost/r30-glp-older-adult-frailty",
+    "utm": "https://bariatria.pro/tpost/r30-glp-older-adult-frailty?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-older-adult-frailty",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/42419343/",
+      "https://diabetesjournals.org/care/article/48/Supplement_1/S266/157556"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Я на GLP‑1, а врач назначил преднизолон. Нужно ли чаще проверять сахар?",
+    "path": "glp1-r30-glp-steroids.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если у вас диабет или раньше повышалась глюкоза, спросите назначившего врача, когда и как часто её проверять во время курса преднизолона. Глюкокортикоиды могут поднимать сахар, даже…",
+    "canonical": "https://bariatria.pro/tpost/r30-glp-steroids",
+    "destination": "https://bariatria.pro/tpost/r30-glp-steroids",
+    "utm": "https://bariatria.pro/tpost/r30-glp-steroids?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-r30-glp-steroids",
+    "citations": [
+      "https://www.diabetes.org.uk/about-diabetes/other-types-of-diabetes/steroid-induced-diabetes",
+      "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/steroid-induced-diabetes",
+      "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Отключили электричество. Можно ли использовать ручку GLP‑1 из холодильника?",
+    "path": "glp1-close-glp-storage-power.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Если ручка могла перегреться или замёрзнуть, отложите её отдельно и до следующего введения уточните пригодность у фармацевта или производителя. Сообщите точное название и форму…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-storage-power",
+    "destination": "https://bariatria.pro/tpost/close-glp-storage-power",
+    "utm": "https://bariatria.pro/tpost/close-glp-storage-power?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-storage-power",
+    "citations": [
+      "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+      "https://ru.geropharm.com/portfolio/endokrinologiya/semavik"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Боюсь иглы и откладываю первые уколы GLP‑1. Как попросить помощи?",
+    "path": "glp1-close-glp-needle-fear.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Сообщите назначившему врачу, что из-за страха вы не можете начать инъекции. Попросите очное обучение с вашей моделью ручки и скажите заранее, если при виде иглы у вас раньше темнело в…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-needle-fear",
+    "destination": "https://bariatria.pro/tpost/close-glp-needle-fear",
+    "utm": "https://bariatria.pro/tpost/close-glp-needle-fear?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-needle-fear",
+    "citations": [
+      "https://www.guysandstthomas.nhs.uk/health-information/needle-phobia-and-overcoming-your-fear",
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Есть диабетическая ретинопатия. Как спланировать осмотр глаз при начале GLP‑1?",
+    "path": "glp1-close-glp-retina-monitoring.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "До начала или усиления лечения сообщите врачу о ретинопатии и дате последнего осмотра глазного дна. Попросите эндокринолога и офтальмолога согласовать, когда оценить сетчатку и кому…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-retina-monitoring",
+    "destination": "https://bariatria.pro/tpost/close-glp-retina-monitoring",
+    "utm": "https://bariatria.pro/tpost/close-glp-retina-monitoring?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-retina-monitoring",
+    "citations": [
+      "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012",
+      "https://www.aao.org/education/clinical-statement/glucagon-like-peptide-1-receptor-agonists-diabetic",
+      "https://www.nhs.uk/conditions/vision-loss/"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На GLP‑1 и инсулине возвращаюсь к тренировкам. Что обсудить о сахаре?",
+    "path": "glp1-close-glp-exercise-insulin.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Если вместе с GLP‑1 вы принимаете инсулин или препарат с риском гипогликемии, до возобновления тренировок согласуйте, когда проверять глюкозу и что взять с собой. Это особенно важно,…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-exercise-insulin",
+    "destination": "https://bariatria.pro/tpost/close-glp-exercise-insulin",
+    "utm": "https://bariatria.pro/tpost/close-glp-exercise-insulin?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-exercise-insulin",
+    "citations": [
+      "https://professional.diabetes.org/sites/default/files/media/tab_10-_physical_activity_article.pdf",
+      "https://www.endocrincentr.ru/sites/default/files/all/specialists/algoritmy_specializirovannoy_medicinskoi_pomoschi_bolnym_sd_2025.pdf#page=82",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На GLP‑1 наедаюсь после нескольких ложек, и это не проходит. Когда проверяют желудок?",
+    "path": "glp1-close-glp-early-satiety.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если насыщение после нескольких ложек повторяется, мешает есть или сопровождается рвотой, сообщите назначившему врачу. Если не удаётся удерживать жидкость или появилась сильная стойкая…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-early-satiety",
+    "destination": "https://bariatria.pro/tpost/close-glp-early-satiety",
+    "utm": "https://bariatria.pro/tpost/close-glp-early-satiety?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-early-satiety",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/symptoms-causes",
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "На семаглутиде еда стала горчить. Как разобраться с изменением вкуса?",
+    "path": "glp1-close-glp-taste-change.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если привычная еда стала горькой или металлической после начала лечения, запишите, когда это произошло и как изменилось питание. Если привкус сохраняется или из-за него вы заметно…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-taste-change",
+    "destination": "https://bariatria.pro/tpost/close-glp-taste-change",
+    "utm": "https://bariatria.pro/tpost/close-glp-taste-change?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-taste-change",
+    "citations": [
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+      "https://www.nidcd.nih.gov/health/taste-disorders"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "После GLP‑1 появилась отрыжка с неприятным запахом. Что записать и когда идти к врачу?",
+    "path": "glp1-close-glp-belching.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если появилась отрыжка с неприятным запахом, отметьте, когда она возникает и есть ли боль, рвота или изменения стула. При сильной сохраняющейся боли, повторной рвоте с невозможностью…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-belching",
+    "destination": "https://bariatria.pro/tpost/close-glp-belching",
+    "utm": "https://bariatria.pro/tpost/close-glp-belching?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-belching",
+    "citations": [
+      "https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf",
+      "https://medlineplus.gov/druginfo/meds/a619057.html"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Мне начинают диализ. Что уточнить о GLP‑1 у нефролога и эндокринолога?",
+    "path": "glp1-close-glp-dialysis.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Сопутствующие состояния",
+    "description": "Сообщите о GLP‑1 нефрологу до начала диализа и попросите согласовать план с назначившим врачом. Возьмите список лекарств, расскажите об аппетите, питании и изменении веса и уточните,…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-dialysis",
+    "destination": "https://bariatria.pro/tpost/close-glp-dialysis",
+    "utm": "https://bariatria.pro/tpost/close-glp-dialysis?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-dialysis",
+    "citations": [
+      "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163914/11-Chronic-Kidney-Disease-and-Risk-Management",
+      "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Мы с близким получаем один препарат. Можно ли пользоваться одной ручкой GLP‑1?",
+    "path": "glp1-close-glp-shared-pen.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Инструкции и безопасность препаратов",
+    "description": "Используйте отдельную шприц‑ручку для каждого человека, даже если препарат одинаковый, а иглу вы меняете. Если ручкой уже воспользовались двое, отложите её и как можно скорее позвоните…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-shared-pen",
+    "destination": "https://bariatria.pro/tpost/close-glp-shared-pen",
+    "utm": "https://bariatria.pro/tpost/close-glp-shared-pen?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-shared-pen",
+    "citations": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637Orig1s039lbl.pdf",
+      "https://www.cdc.gov/injection-safety/media/pdfs/Insulin-Pen-Safety-Handout-P.pdf"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "Ночью датчик глюкозы показывает низкий сахар на GLP‑1. Когда нужен глюкометр?",
+    "path": "glp1-close-glp-sensor-low.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Симптомы и безопасность",
+    "description": "Если показание датчика не совпадает с самочувствием, проверьте глюкозу глюкометром по инструкции к устройству. При симптомах гипогликемии действуйте по своему плану. Если человек…",
+    "canonical": "https://bariatria.pro/tpost/close-glp-sensor-low",
+    "destination": "https://bariatria.pro/tpost/close-glp-sensor-low",
+    "utm": "https://bariatria.pro/tpost/close-glp-sensor-low?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-close-glp-sensor-low",
+    "citations": [
+      "https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices",
+      "https://diabetesjournals.org/compendia/article/2026/1/16/172321/Chapter-4-Preventing-Hypoglycemia-and-Mitigating",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+    ],
+    "canonical_basis": "exact title in verified public source map"
+  },
+  {
+    "title": "GLP‑1 и сидячая работа: когда стоит обсудить лечение с врачом",
+    "path": "desk-glp1-evaluation.html",
+    "category": "Терапия GLP‑1",
+    "topic": "GLP‑1 и работа за компьютером",
+    "description": "Сидячая работа сама по себе не является показанием к терапии GLP‑1. Разберём, какие вопросы помогут оценить метаболическое здоровье.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-evaluation.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=desk-glp1-evaluation",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity"
+    ],
+    "canonical_basis": "original educational guide"
+  },
+  {
+    "title": "Работа за компьютером: как уменьшить длинные периоды сидения",
+    "path": "desk-glp1-movement.html",
+    "category": "Терапия GLP‑1",
+    "topic": "GLP‑1 и работа за компьютером",
+    "description": "Перерывы для движения можно встроить в рабочий день без спортивных рекордов и компенсации еды.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-movement.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=desk-glp1-movement",
+    "citations": [
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "original educational guide"
+  },
+  {
+    "title": "GLP‑1, ночные релизы и сон: что важно сообщить врачу",
+    "path": "desk-glp1-sleep.html",
+    "category": "Терапия GLP‑1",
+    "topic": "GLP‑1 и работа за компьютером",
+    "description": "Ночные смены и нестабильный график могут мешать восстановлению. Сон стоит обсуждать наряду с лечением и питанием.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-sleep.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=desk-glp1-sleep",
+    "citations": [
+      "https://www.cdc.gov/sleep/about/index.html",
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
+    ],
+    "canonical_basis": "original educational guide"
+  },
+  {
+    "title": "Питание на GLP‑1 во время рабочего дня за компьютером",
+    "path": "desk-glp1-nutrition.html",
+    "category": "Терапия GLP‑1",
+    "topic": "GLP‑1 и работа за компьютером",
+    "description": "При снижении аппетита важна достаточность питания и жидкости, а не стремление есть как можно меньше.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-nutrition.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=desk-glp1-nutrition",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity"
+    ],
+    "canonical_basis": "original educational guide"
+  },
+  {
+    "title": "GLP‑1 и мышечная функция: как отслеживать работоспособность",
+    "path": "desk-glp1-muscle.html",
+    "category": "Терапия GLP‑1",
+    "topic": "GLP‑1 и работа за компьютером",
+    "description": "При лечении ожирения важно следить за повседневной функцией, полноценным питанием и переносимостью нагрузки.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-muscle.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=desk-glp1-muscle",
+    "citations": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/",
+      "https://www.who.int/en/news-room/fact-sheets/detail/physical-activity"
+    ],
+    "canonical_basis": "original educational guide"
+  },
+  {
+    "title": "Дневник разработчика на GLP‑1: что подготовить к контрольному приёму",
+    "path": "desk-glp1-visit.html",
+    "category": "Терапия GLP‑1",
+    "topic": "GLP‑1 и работа за компьютером",
+    "description": "Простой список наблюдений помогает обсуждать лечение без навязчивого контроля и передачи персональных данных.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-visit.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=desk-glp1-visit",
+    "citations": [
+      "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+    ],
+    "canonical_basis": "original educational guide"
   }
 ]
