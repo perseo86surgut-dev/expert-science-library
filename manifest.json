@@ -1735,5 +1735,179 @@
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
     ],
     "canonical_basis": "original educational guide"
+  },
+  {
+    "title": "STEP 1: что показало исследование семаглутида при ожирении",
+    "path": "glp1-study-step1.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Разбор рандомизированного исследования STEP 1: результаты, участники, переносимость и границы применимости.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step1.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-step1",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/33567185/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-1: что известно из исследования тирзепатида",
+    "path": "glp1-study-sm1.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Дизайн и результаты 72-недельного исследования тирзепатида при ожирении без диабета.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm1.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-sm1",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/35658024/",
+      "https://pubmed.ncbi.nlm.nih.gov/40353578/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SELECT: семаглутид и сердечно-сосудистые события",
+    "path": "glp1-study-select.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Как понимать абсолютный и относительный эффект в исследовании SELECT и на кого распространяются результаты.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-select.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-select",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "FLOW: семаглутид, хроническая болезнь почек и диабет 2-го типа",
+    "path": "glp1-study-flow.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Разбор почечных исходов FLOW и ограничений переноса данных на другие группы.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-flow.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-flow",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/38785209/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-5: прямое сравнение тирзепатида и семаглутида",
+    "path": "glp1-study-sm5.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Рандомизированное сравнение двух препаратов: что измеряли и почему это не универсальный рейтинг терапии.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm5.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-sm5",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/40353578/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "STEP 1 extension: что наблюдали после прекращения семаглутида",
+    "path": "glp1-study-extension.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Продлённое наблюдение после завершения STEP 1 и его ограничения.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-extension.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-extension",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/35441470/",
+      "https://pubmed.ncbi.nlm.nih.gov/33567185/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-4: продолжение терапии тирзепатидом и поддержание результата",
+    "path": "glp1-study-sm4.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Рандомизированная фаза отмены в SURMOUNT-4: как читать изменение массы.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm4.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-sm4",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/38078870/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "STEP-HFpEF: семаглутид, ожирение и сердечная недостаточность",
+    "path": "glp1-study-hf.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Как интерпретировать изменения симптомов и физической функции в STEP-HFpEF.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-hf.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-hf",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/37622681/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-OSA: как исследовали тирзепатид при апноэ сна",
+    "path": "glp1-study-osa.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Два параллельных испытания при обструктивном апноэ сна и ожирении: дизайн и клинические исходы.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-osa.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-osa",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/38912654/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "SURMOUNT-1: длительное наблюдение при предиабете",
+    "path": "glp1-study-pre.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Трёхлетние данные о диагностировании диабета в подгруппе с ожирением и предиабетом.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-pre.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-pre",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/39536238/",
+      "https://pubmed.ncbi.nlm.nih.gov/35658024/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "Почему нельзя напрямую сравнивать проценты STEP 1 и SURMOUNT-1",
+    "path": "glp1-study-compare.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Как отличать косвенное сопоставление испытаний от прямого сравнительного исследования.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-compare.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-compare",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/33567185/",
+      "https://pubmed.ncbi.nlm.nih.gov/35658024/",
+      "https://pubmed.ncbi.nlm.nih.gov/40353578/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
+  },
+  {
+    "title": "Как читать таблицы нежелательных явлений в исследованиях GLP‑1",
+    "path": "glp1-study-safety.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Разница между любым нежелательным явлением, серьёзным событием и прекращением терапии.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-safety.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-safety",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/33567185/",
+      "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    ],
+    "canonical_basis": "original research summary, self canonical"
   }
 ]

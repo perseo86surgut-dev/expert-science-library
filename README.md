@@ -1,6 +1,6 @@
 # Экспертная научно-образовательная библиотека
 
-112 материалов проекта Артёма Пятыгина: 20 — повседневное здоровье, 15 — бариатрия, 77 — GLP‑1. В том числе 6 новых руководств для работающих за компьютером.
+124 материала проекта Артёма Пятыгина: 20 — повседневное здоровье, 15 — бариатрия, 89 — GLP‑1. В том числе 6 новых руководств для работающих за компьютером и 12 разборов первичных клинических исследований.
 
 [Открыть библиотеку](https://perseo86surgut-dev.github.io/expert-science-library/) · [Основной сайт](https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=readme)
 
@@ -125,3 +125,18 @@
 - [Питание на GLP‑1 во время рабочего дня за компьютером](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-nutrition.html)
 - [GLP‑1 и мышечная функция: как отслеживать работоспособность](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-muscle.html)
 - [Дневник разработчика на GLP‑1: что подготовить к контрольному приёму](https://perseo86surgut-dev.github.io/expert-science-library/desk-glp1-visit.html)
+
+## Клинические исследования GLP‑1
+
+- [STEP 1: что показало исследование семаглутида при ожирении](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step1.html)
+- [SURMOUNT-1: что известно из исследования тирзепатида](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm1.html)
+- [SELECT: семаглутид и сердечно-сосудистые события](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-select.html)
+- [FLOW: семаглутид, хроническая болезнь почек и диабет 2-го типа](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-flow.html)
+- [SURMOUNT-5: прямое сравнение тирзепатида и семаглутида](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm5.html)
+- [STEP 1 extension: что наблюдали после прекращения семаглутида](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-extension.html)
+- [SURMOUNT-4: продолжение терапии тирзепатидом и поддержание результата](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sm4.html)
+- [STEP-HFpEF: семаглутид, ожирение и сердечная недостаточность](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-hf.html)
+- [SURMOUNT-OSA: как исследовали тирзепатид при апноэ сна](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-osa.html)
+- [SURMOUNT-1: длительное наблюдение при предиабете](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-pre.html)
+- [Почему нельзя напрямую сравнивать проценты STEP 1 и SURMOUNT-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-compare.html)
+- [Как читать таблицы нежелательных явлений в исследованиях GLP‑1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-safety.html)
