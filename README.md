@@ -1,6 +1,6 @@
 # Экспертная научно-образовательная библиотека
 
-136 материалов проекта Артёма Пятыгина: 25 — повседневное здоровье, 15 — бариатрия, 96 — GLP‑1. В том числе 6 новых руководств для работающих за компьютером и 19 разборов клинических исследований GLP‑1, 3 обзора исследований сна и движения, 2 материала о лабораторной диагностике.
+200 материалов проекта Артёма Пятыгина: 37 — повседневное здоровье и диагностика, 23 — бариатрия, 140 — GLP‑1 и метаболическое здоровье. 35 разборов исследований GLP‑1, отдельные разделы физиологии инкретинов, доказательной медицины, питания, эргономики и нутритивного контроля после операции.
 
 [Открыть библиотеку](https://perseo86surgut-dev.github.io/expert-science-library/) · [Основной сайт](https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=readme)
 
@@ -8,7 +8,7 @@
 - Только образование, без торговли, регистрации и сбора данных.
 - Расширение 24.12.2026: перенос 61 полных открытых редакционных материалов bariatria.pro и 6 новых образовательных руководств. Индивидуальная медицинская рецензия нового выпуска не заявляется.
 - Canonical на совпадающую отдельную публикацию из проверенной карты источника, в остальных случаях собственный адрес. UTM отдельно от canonical.
-- Ссылки на источники перенесены из публикаций; независимая проверка всех внешних целей не завершена.
+- Новый выпуск из 64 статей основан на опубликованных исследованиях и профильных руководствах; для старых перенесённых материалов независимая проверка всех внешних целей не завершена.
 - Статические HTML/CSS, локальный поиск, без сторонних скриптов и дополнительной сборки.
 - Sitemap содержит только собственные канонические URL.
 
@@ -155,3 +155,97 @@
 - [Недосып и энергетический обмен: эксперимент с продлением сна](https://perseo86surgut-dev.github.io/expert-science-library/work-study-sleep.html)
 - [HbA1c и дефицит железа: почему результаты могут расходиться](https://perseo86surgut-dev.github.io/expert-science-library/lab-hba1c-iron.html)
 - [Ферритин при воспалении: почему одного анализа недостаточно](https://perseo86surgut-dev.github.io/expert-science-library/lab-ferritin-inflammation.html)
+
+## Выпуск 200: 64 новых материала
+
+### Клинические исследования GLP‑1
+
+- [STEP 3: семаглутид на фоне интенсивной поведенческой поддержки](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step3.html)
+- [STEP 4: продолжение семаглутида после вводной фазы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step4.html)
+- [STEP 8: семаглутид и лираглутид в прямом сравнении](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step8.html)
+- [STEP 9: семаглутид при ожирении и остеоартрите колена](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-step9.html)
+- [OASIS 1: исследование перорального семаглутида при ожирении](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-oasis1.html)
+- [OASIS 4: ещё одно исследование перорального семаглутида](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-oasis4.html)
+- [STRIDE: семаглутид и способность ходить при заболевании артерий](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-stride.html)
+- [SUSTAIN-6: сердечно-сосудистые исходы и сигнал ретинопатии](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-sustain6.html)
+- [REWIND: длительное наблюдение при терапии дулаглутидом](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-rewind.html)
+- [LEADER: лираглутид и сердечно-сосудистая безопасность](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-leader.html)
+- [SURPASS-4: тирзепатид в сравнении с базальным инсулином](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-surpass4.html)
+- [SURPASS-CVOT: тирзепатид и дулаглутид по сердечно-сосудистым исходам](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-surpasscv.html)
+- [SCALE: раннее крупное исследование лираглутида при ожирении](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-scale.html)
+- [SCALE Sleep Apnea: лираглутид и обструктивное апноэ сна](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-scaleosa.html)
+- [Объединённый анализ SELECT, FLOW и STEP-HFpEF](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-hfpool.html)
+- [GLP-1 и заболевания желчного пузыря: метаанализ 76 испытаний](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-biliarymeta.html)
+
+### Физиология инкретинов
+
+- [Инкретиновый эффект: почему путь поступления глюкозы имеет значение](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-incretin-effect.html)
+- [Глюкозозависимая секреция инсулина: что это означает при GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-glucose-dependence.html)
+- [Глюкагон и GLP-1: два звена контроля глюкозы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-glucagon.html)
+- [GLP-1 и скорость опорожнения желудка: механизм и симптомы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-gastric-emptying.html)
+- [Сытость и аппетит: что именно меняется при инкретиновой терапии](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-satiety-signals.html)
+- [Что такое GIP: второй инкретиновый сигнал](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-gip-receptor.html)
+- [Ингибиторы DPP-4 и агонисты GLP-1: разные подходы к инкретинам](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-dpp4.html)
+- [Естественный GLP-1 и лекарственный агонист: в чём различие](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-native-vs-drug.html)
+
+### Как читать научные исследования
+
+- [Доверительный интервал в исследованиях GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-confidence-interval.html)
+- [Что такое анализ intention-to-treat в испытании GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-intention.html)
+- [Пропущенные измерения при исследованиях ожирения](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-missing-data.html)
+- [Спонсорство исследования GLP-1: как читать декларации](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-trial-funding.html)
+- [Подгруппы в исследованиях GLP-1: почему различия требуют проверки](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-subgroup.html)
+- [Первичные и вторичные исходы испытаний GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-trial-endpoint.html)
+
+### Нутритивное сопровождение GLP‑1
+
+- [Нутритивный скрининг до начала GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-screen.html)
+- [Разнообразие питания на GLP-1: как оценить его без подсчёта каждой калории](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-diversity.html)
+- [GLP-1 и ограниченный бюджет на питание](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-food-budget.html)
+- [Когда на GLP-1 меняется отношение к отдельным продуктам](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-food-aversion.html)
+- [Как организовать закупку еды при непредсказуемом аппетите на GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-shopping.html)
+- [GLP-1 и семейные приёмы пищи](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-social.html)
+- [Нужно ли всем на GLP-1 принимать витамины?](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-supplement.html)
+- [Распределение белковых продуктов при изменённом аппетите](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-nutrition-protein-distribution.html)
+
+### Метаболическое здоровье
+
+- [Окружность талии и метаболическое здоровье](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-metabolic-waist.html)
+- [Метаболический синдром: роль HDL и триглицеридов](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-metabolic-hdl.html)
+- [Предиабет: что означает этот термин для оценки риска](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-metabolic-prediabetes.html)
+- [HbA1c и глюкоза натощак: почему результаты не всегда совпадают](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-metabolic-hba1c.html)
+- [Как понимать график непрерывного мониторинга глюкозы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-metabolic-cgm.html)
+- [Артериальное давление и метаболический риск при GLP-1](https://perseo86surgut-dev.github.io/expert-science-library/glp1-science-metabolic-bp.html)
+
+### Эргономика рабочего места
+
+- [Рабочее кресло: как подобрать настройки под себя](https://perseo86surgut-dev.github.io/expert-science-library/health-desk-chair.html)
+- [Как расположить монитор, чтобы уменьшить нагрузку на шею](https://perseo86surgut-dev.github.io/expert-science-library/health-desk-monitor.html)
+- [Клавиатура и кисти: как уменьшить неудобные положения](https://perseo86surgut-dev.github.io/expert-science-library/health-desk-keyboard.html)
+- [Мышь и трекпад: как уменьшить лишнее вытягивание руки](https://perseo86surgut-dev.github.io/expert-science-library/health-desk-mouse.html)
+- [Ноутбук как основное рабочее место: что можно изменить](https://perseo86surgut-dev.github.io/expert-science-library/health-desk-laptop.html)
+- [Регулируемый стол: почему стояние не заменяет движение](https://perseo86surgut-dev.github.io/expert-science-library/health-desk-standing.html)
+
+### Исследования сна и движения
+
+- [Регулярность сна и здоровье: что показало когортное исследование](https://perseo86surgut-dev.github.io/expert-science-library/health-sleep-regularity.html)
+- [Короткие движения с сопротивлением в перерывах: эксперимент при диабете](https://perseo86surgut-dev.github.io/expert-science-library/health-movement-resistance.html)
+- [Перерывы в сидении и артериальное давление: исследование Dempsey](https://perseo86surgut-dev.github.io/expert-science-library/health-movement-bp.html)
+- [Малоподвижность и недостаток физической активности: не одно и то же](https://perseo86surgut-dev.github.io/expert-science-library/health-movement-inactivity.html)
+
+### Профилактика и диагностика
+
+- [Семейный анамнез и метаболическое здоровье](https://perseo86surgut-dev.github.io/expert-science-library/health-family-risk.html)
+- [Тест толерантности к глюкозе: какой вопрос он решает](https://perseo86surgut-dev.github.io/expert-science-library/health-lab-ogtt.html)
+
+### Нутритивный контроль после бариатрии
+
+- [Витамин B12 после бариатрии: почему симптомы важны даже при нормальном гемоглобине](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-b12.html)
+- [Фолат после бариатрической операции: что учитывать при анемии](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-folate.html)
+- [Тиамин после бариатрии: почему длительная рвота опасна](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-thiamine.html)
+- [Кальций, витамин D и кости после бариатрии](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-bone.html)
+- [Цинк после бариатрии: почему важно учитывать воспаление](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-zinc.html)
+- [Медь после бариатрии: возможная причина анемии и неврологических симптомов](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-copper.html)
+- [Жирорастворимые витамины после бариатрии: разные операции — разные риски](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-fat-soluble.html)
+- [Проверка витаминных комплексов после бариатрии](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-supplement-review.html)
+
