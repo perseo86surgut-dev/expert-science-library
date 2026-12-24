@@ -3007,5 +3007,89 @@
       "https://bomss.org/bomss-gp-consultation-guide-for-post-bariatric-surgery-annual-reviews/"
     ],
     "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "SURPASS-2: тирзепатид и семаглутид при диабете 2-го типа",
+    "path": "glp1-study-surpass2.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Почему сравнение по HbA1c не является универсальным рейтингом инкретиновой терапии.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-surpass2.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-surpass2",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/34170647/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "PIONEER 6: сердечно-сосудистая безопасность перорального семаглутида",
+    "path": "glp1-study-pioneer6.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Что означает доказательство не меньшей безопасности и чем оно отличается от доказательства пользы.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-pioneer6.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-pioneer6",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/31185157/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "AMPLITUDE-O: эфпегленатид, сердце и почки при диабете",
+    "path": "glp1-study-amplitudeo.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Чем комбинированные сердечно-сосудистые и почечные исходы отличаются друг от друга.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-amplitudeo.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-amplitudeo",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/34215025/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "Harmony Outcomes: альбиглутид и сердечно-сосудистые события",
+    "path": "glp1-study-harmony.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Как интерпретировать относительные и абсолютные показатели у пациентов с установленным сердечно-сосудистым заболеванием.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-harmony.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-harmony",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/30291013/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "EXSCEL: эксенатид и сердечно-сосудистые исходы",
+    "path": "glp1-study-exscel.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Почему статистически незначимое превосходство нельзя превращать в доказанное снижение риска.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-exscel.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-exscel",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/28910237/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
+  },
+  {
+    "title": "ELIXA: ликсисенатид после острого коронарного синдрома",
+    "path": "glp1-study-elixa.html",
+    "category": "Терапия GLP‑1",
+    "topic": "Клинические исследования GLP‑1",
+    "description": "Почему результаты исследования у пациентов после коронарного события нельзя переносить на всю группу GLP-1.",
+    "canonical": "https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-elixa.html",
+    "destination": "https://bariatria.pro/glp-1",
+    "utm": "https://bariatria.pro/glp-1?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=glp1-study-elixa",
+    "citations": [
+      "https://pubmed.ncbi.nlm.nih.gov/26630143/"
+    ],
+    "canonical_basis": "original editorial educational article, self canonical"
   }
 ]

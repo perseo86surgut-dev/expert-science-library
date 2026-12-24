@@ -1,6 +1,6 @@
 # Экспертная научно-образовательная библиотека
 
-200 материалов проекта Артёма Пятыгина: 37 — повседневное здоровье и диагностика, 23 — бариатрия, 140 — GLP‑1 и метаболическое здоровье. 35 разборов исследований GLP‑1, отдельные разделы физиологии инкретинов, доказательной медицины, питания, эргономики и нутритивного контроля после операции.
+206 материалов проекта Артёма Пятыгина: 37 — повседневное здоровье и диагностика, 23 — бариатрия, 146 — GLP‑1 и метаболическое здоровье. 41 разбор исследований GLP‑1, отдельные разделы физиологии инкретинов, доказательной медицины, питания, эргономики и нутритивного контроля после операции.
 
 [Открыть библиотеку](https://perseo86surgut-dev.github.io/expert-science-library/) · [Основной сайт](https://bariatria.pro/library?utm_source=github&utm_medium=referral&utm_campaign=expert_science_library&utm_content=readme)
 
@@ -249,3 +249,11 @@
 - [Жирорастворимые витамины после бариатрии: разные операции — разные риски](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-fat-soluble.html)
 - [Проверка витаминных комплексов после бариатрии](https://perseo86surgut-dev.github.io/expert-science-library/bariatric-lab-supplement-review.html)
 
+## Дополнение выпуска: шесть исследований GLP‑1
+
+- [SURPASS-2: тирзепатид и семаглутид при диабете 2-го типа](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-surpass2.html)
+- [PIONEER 6: сердечно-сосудистая безопасность перорального семаглутида](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-pioneer6.html)
+- [AMPLITUDE-O: эфпегленатид, сердце и почки при диабете](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-amplitudeo.html)
+- [Harmony Outcomes: альбиглутид и сердечно-сосудистые события](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-harmony.html)
+- [EXSCEL: эксенатид и сердечно-сосудистые исходы](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-exscel.html)
+- [ELIXA: ликсисенатид после острого коронарного синдрома](https://perseo86surgut-dev.github.io/expert-science-library/glp1-study-elixa.html)
