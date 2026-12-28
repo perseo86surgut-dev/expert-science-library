@@ -1,44 +1,72 @@
-name: Verify changed category covers and locale markers (stage 50)
+name: Targeted mobile library search and recent article navigation (stage 52)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
 permissions:
   contents: read
 jobs:
-  verify-changed-covers-only:
+  verify-changed-library-and-article-ui:
     runs-on: ubuntu-latest
-    timeout-minutes: 7
+    timeout-minutes: 6
     steps:
-      - name: Install test dependency and CJK fallback
+      - name: Install existing test dependency and CJK fonts
         run: |
           npm install --no-save playwright@1.51.1
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
-      - name: Verify only 36 changed article covers at mobile width
+      - name: Check only the three changed libraries and two stage 51 article samples
         run: |
           mkdir -p evidence
-          cat > cover-qa.cjs <<'JS'
-          const {chromium}=require('playwright');const fs=require('fs');
-          const manifest={"/en/bariatric-surgery-metabolism-research":"research","/en/bariatric-operations-sg":"sg","/en/bariatric-operations-rygb":"rygb","/en/bariatric-operations-oagb":"oagb","/en/bariatric-operations-sadi-s":"sadi-s","/en/bariatric-operations-bpd-ds":"bpd-ds","/en/bariatric-operations-lagb":"lagb","/en/bariatric-operations-revision":"revision","/en/bariatric-operations-esg":"esg","/en/gastric-bypass-reversal":"reversal","/zh-cn/library/glp-1":"glp1","/vi/library/vi-glp-1":"glp1","/zh-cn/library/nausea-on-glp1-therapy":"glp1","/vi/library/vi-nausea-on-glp1-therapy":"glp1","/zh-cn/library/vitamins-after-bariatric-surgery":"vitamins","/vi/library/vi-vitamins-after-bariatric-surgery":"vitamins","/zh-cn/library/bariatric-operations":"surgery","/vi/library/vi-bariatric-operations":"surgery","/zh-cn/library/bariatric-operations-sg":"sg","/vi/library/vi-bariatric-operations-sg":"sg","/zh-cn/library/bariatric-operations-rygb":"rygb","/vi/library/vi-bariatric-operations-rygb":"rygb","/zh-cn/library/bariatric-operations-oagb":"oagb","/vi/library/vi-bariatric-operations-oagb":"oagb","/zh-cn/library/bariatric-operations-sadi-s":"sadi-s","/vi/library/vi-bariatric-operations-sadi-s":"sadi-s","/zh-cn/library/bariatric-operations-bpd-ds":"bpd-ds","/vi/library/vi-bariatric-operations-bpd-ds":"bpd-ds","/zh-cn/library/bariatric-operations-lagb":"lagb","/vi/library/vi-bariatric-operations-lagb":"lagb","/zh-cn/library/bariatric-operations-revision":"revision","/vi/library/vi-bariatric-operations-revision":"revision","/zh-cn/library/bariatric-operations-esg":"esg","/vi/library/vi-bariatric-operations-esg":"esg","/zh-cn/library/gastric-bypass-reversal":"reversal","/vi/library/vi-gastric-bypass-reversal":"reversal"};
+          cat > targeted-qa.cjs <<'JS'
+          const {chromium}=require('playwright'),fs=require('fs');
           const origin='https://bariatria.pro';
-          const reps=new Set(['/en/bariatric-operations-sg','/zh-cn/library/bariatric-operations-sg','/vi/library/vi-bariatric-operations-sg']);
-          const markers=new Set(['/vi/library/vi-bariatric-operations-sg','/vi/library/vi-bariatric-operations-rygb','/vi/library/vi-bariatric-operations-oagb']);
-          const name=p=>p.slice(1).replaceAll('/','_');
-          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const entries=Object.entries(manifest);const results=[];let next=0;
-          async function worker(){const page=await context.newPage();while(next<entries.length){const [path,topic]=entries[next++];let r={path,topic};try{
-            const response=await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:27000});r.status=response.status();await page.locator('.intl-cover-v49').waitFor({state:'visible',timeout:16000});
-            await page.waitForFunction(()=>{const p=document.querySelector('.intl-cover-v49'),logo=p?.querySelector('.intl-cover-v49-logo'),im=p?.querySelector('.intl-cover-v49-photo');return logo?.complete&&im?.complete},null,{timeout:10000});
-            Object.assign(r,await page.evaluate(()=>{const c=document.querySelector('.intl-cover-v49'),box=c.getBoundingClientRect(),im=c.querySelector('.intl-cover-v49-photo'),f=c.querySelector('.intl-cover-v49-visual'),logo=c.querySelector('.intl-cover-v49-logo');const b=im?.getBoundingClientRect(),a=f?.getBoundingClientRect();const dates=Array.from(document.querySelectorAll('.js-feed-post-date')).filter(e=>/^(today|yesterday|just now)$/i.test(e.textContent.trim()));return {kind:c.dataset.coverKind,topicActual:c.dataset.intlTopic,lang:document.documentElement.lang,coverCount:document.querySelectorAll('.intl-cover-v49').length,logo:logo.naturalWidth>0,photo:im?.naturalWidth>0,cropFilled:!!b&&!!a&&b.left<=a.left+1&&b.top<=a.top+1&&b.right>=a.right-1&&b.bottom>=a.bottom-1,coverFits:box.left>=-1&&box.right<=innerWidth+1&&box.width>200,overflow:document.documentElement.scrollWidth>innerWidth+2,localizedText:c.innerText,relativeDates:dates.length,relativeDatesHidden:dates.every(e=>getComputedStyle(e.closest('.t-feed__post-popup__date-wrapper')||e).display==='none'),markerOld:document.querySelector('.t-feed__post-popup__text')?.innerText.includes('bản tiếng Việt đang được chuẩn bị')||false,markerLink:!!document.querySelector('.t-feed__post-popup__text a[href="/vi/library/vi-bariatric-operations"]')}}));
-            if(reps.has(path)){await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'evidence/mobile_'+name(path)+'.png'});}
-            const expectedLang=path.startsWith('/en/')?'en':path.startsWith('/vi/')?'vi':'zh-CN';
-            r.pass=r.status===200&&r.lang===expectedLang&&r.coverCount===1&&r.logo&&r.coverFits&&!r.overflow&&r.kind==='category'&&r.topicActual===topic&&r.photo&&r.cropFilled&&r.relativeDatesHidden&&(!markers.has(path)||(!r.markerOld&&r.markerLink));
-          }catch(e){r.error=String(e);r.pass=false;}results.push(r);console.log(path,r.pass?'PASS':'CHECK',r.error||r.kind||'');}await page.close();}
-          await Promise.all(Array.from({length:6},worker));await browser.close();results.sort((a,b)=>a.path.localeCompare(b.path));fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));const summary={total:results.length,passed:results.filter(x=>x.pass).length,category:results.filter(x=>x.kind==='category'&&x.photo&&x.cropFilled).length,hiddenRelativeDates:results.filter(x=>x.relativeDates>0&&x.relativeDatesHidden).length,verifiedMarkerLinks:results.filter(x=>markers.has(x.path)&&x.markerLink&&!x.markerOld).length,failures:results.filter(x=>!x.pass)};fs.writeFileSync('evidence/summary.json',JSON.stringify(summary,null,2));console.log(JSON.stringify(summary));if(summary.passed!==summary.total)process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
+          const libraries=[
+            {lang:'en',path:'/en/library',query:'ferritin',expected:1,total:39,input:'#expert-en-reading-finder input[type=search]',cards:'#expert-en-section-main > .grid > .card',clear:'#expert-en-reading-finder [data-reset]',status:'#expert-en-reading-finder [role=status]'},
+            {lang:'zh-CN',path:'/zh-cn/library',query:'铁蛋白',expected:2,total:66,input:'#intl-article-search',cards:'.intl-content .intl-group .intl-card',clear:'.intl-search-v52-tools button',status:'.intl-search-v52-tools [role=status]'},
+            {lang:'vi',path:'/vi/library',query:'thieu mau',expected:5,total:66,input:'#intl-article-search',cards:'.intl-content .intl-group .intl-card',clear:'.intl-search-v52-tools button',status:'.intl-search-v52-tools [role=status]'}
+          ];
+          const articles=[{lang:'zh-CN',path:'/zh-cn/library/bariatric-operations-sg'},{lang:'vi',path:'/vi/library/vi-bariatric-operations-sg'}];
+          (async()=>{
+            const b=await chromium.launch({channel:'chrome',headless:true});
+            const results=[];
+            const contexts=await Promise.all([320,390].map(width=>b.newContext({viewport:{width,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true,reducedMotion:'reduce'})));
+            await Promise.all(contexts.map(async(ctx,i)=>{
+              const width=[320,390][i];
+              for(const d of libraries){
+                const p=await ctx.newPage(); const r={lang:d.lang,path:d.path,width,type:'library'};
+                try{
+                  const res=await p.goto(origin+d.path,{waitUntil:'domcontentloaded',timeout:27000});r.status=res.status();
+                  await p.locator('.intl-hero .intl-cta[data-intl-library-v52=true]').waitFor({state:'visible',timeout:18000});
+                  const visible=()=>p.locator(d.cards+':visible').count();
+                  r.initial=await visible();
+                  r.alternates=await p.locator('head link[hreflang]').count();
+                  await p.locator('.intl-hero .intl-cta').click();
+                  r.focus=await p.locator(d.input).evaluate(e=>document.activeElement===e);
+                  await p.locator(d.input).fill(d.query);
+                  await p.waitForFunction(({selector,n})=>Array.from(document.querySelectorAll(selector)).filter(e=>e.getBoundingClientRect().height>0).length===n,{selector:d.cards,n:d.expected});
+                  r.found=await visible();r.resultText=await p.locator(d.status).innerText();
+                  r.overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
+                  r.searchFits=await p.locator(d.input).evaluate(e=>{const a=e.getBoundingClientRect();return a.left>=-1&&a.right<=innerWidth+1&&a.height>=40});
+                  if(width===390){await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:'evidence/search_'+d.lang+'_390.png'});}
+                  await p.locator(d.input).fill('zzzznoresults123');
+                  r.empty=await visible();
+                  await p.locator(d.clear).click();r.restored=await visible();
+                  if(d.lang!=='en'){const btn=p.locator('#intl-catalog-v51-toggle');r.collapsed=await btn.getAttribute('aria-expanded')==='false';await btn.click();r.expanded=await btn.getAttribute('aria-expanded')==='true';await btn.click();r.recollapsed=await btn.getAttribute('aria-expanded')==='false';}
+                  r.pass=r.status===200&&r.initial===d.total&&r.alternates===4&&r.focus&&r.found===d.expected&&r.empty===0&&r.restored===d.total&&r.searchFits&&!r.overflow&&(d.lang==='en'||r.collapsed&&r.expanded&&r.recollapsed);
+                }catch(e){r.pass=false;r.error=String(e);}finally{results.push(r);console.log(d.path,width,r.pass?'PASS':'FAIL',r.error||r.resultText||'');await p.close();}
+              }
+              if(width===390)for(const d of articles){let r={...d,width,type:'article'};const p=await ctx.newPage();try{const res=await p.goto(origin+d.path,{waitUntil:'domcontentloaded',timeout:27000});r.status=res.status();await p.locator('.intl-cover-v49').waitFor({state:'visible',timeout:18000});await p.waitForFunction(()=>!!document.querySelector('script[id*="v51"]')&&document.body.innerText.length>1000,null,{timeout:10000}).catch(()=>{});Object.assign(r,await p.evaluate(()=>{const c=document.querySelector('.intl-cover-v49'),b=c.getBoundingClientRect(),txt=document.querySelector('.t-feed__post-popup__text')?.innerText||'';return {overflow:document.documentElement.scrollWidth>innerWidth+2,coverFits:b.left>=-1&&b.right<=innerWidth+1,lang:document.documentElement.lang,notice:/仅供教育参考|Tài liệu chỉ nhằm mục đích giáo dục/i.test(document.body.innerText),relatedRYGB:!!document.querySelector('.t-feed__post-popup__text a[href="/vi/library/vi-bariatric-operations-rygb"]'),textLength:txt.length}}));r.pass=r.status===200&&r.lang===d.lang&&r.coverFits&&!r.overflow&&r.notice&&(d.lang!=='vi'||r.relatedRYGB);await p.screenshot({path:'evidence/article_'+d.lang+'_390.png'});}catch(e){r.pass=false;r.error=String(e);}finally{results.push(r);console.log(d.path,width,r.pass?'PASS':'FAIL',r.error||'');await p.close();}}
+              await ctx.close();
+            }));
+            await b.close();results.sort((a,b)=>a.path.localeCompare(b.path)||a.width-b.width);
+            const summary={total:results.length,passed:results.filter(r=>r.pass).length,libraries:results.filter(r=>r.type==='library'&&r.pass).length,articles:results.filter(r=>r.type==='article'&&r.pass).length,failed:results.filter(r=>!r.pass)};
+            fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));fs.writeFileSync('evidence/summary.json',JSON.stringify(summary,null,2));console.log(JSON.stringify(summary));if(summary.total!==8||summary.passed!==8)process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-          node cover-qa.cjs
+          node targeted-qa.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: intl-public-category-cover-stage50
+          name: intl-public-library-stage52
           path: evidence/
           retention-days: 1
           if-no-files-found: error
