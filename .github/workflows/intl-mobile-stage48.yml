@@ -1,4 +1,4 @@
-name: International mobile QA (stage 48)
+name: International CJK rendering QA (stage 48)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
@@ -17,13 +17,37 @@ jobs:
           node-version: '22'
       - name: Install browser test dependency
         run: npm install --no-save --no-audit --no-fund playwright@1.51.1
-      - name: Test public responsive pages only
-        run: node qa/intl-mobile-stage48.mjs
+      - name: Install system CJK fonts (normal visitor font fallback)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          fc-match ':lang=zh-cn'
+      - name: Render only impacted CJK screenshots
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('qa/intl-mobile-stage48.mjs')
+          s=p.read_text()
+          s=s.replace("await fs.mkdir('qa-output'", "for(let i=jobs.length-1;i>=0;i--)if(!(jobs[i].lang==='zh-CN'||(jobs[i].kind==='home'&&['en','vi'].includes(jobs[i].lang))))jobs.splice(i,1);\nawait fs.mkdir('qa-output'")
+          s=s.replace("  await page.screenshot(", """  if(j.lang==='zh-CN'){
+            const c=await context.newCDPSession(page);
+            await c.send('DOM.enable'); await c.send('CSS.enable');
+            const {root}=await c.send('DOM.getDocument');
+            r.platformFonts={};
+            for(const sel of ['.intl-languages a[lang="zh-CN"]','.t-feed__post-popup__title','.t-feed__post-popup__text p','h1']){
+              const {nodeId}=await c.send('DOM.querySelector',{nodeId:root.nodeId,selector:sel});
+              if(nodeId)r.platformFonts[sel]=(await c.send('CSS.getPlatformFontsForNode',{nodeId})).fonts;
+            }
+          }
+          await page.screenshot(""")
+          p.write_text(s)
+          PY
+          node qa/intl-mobile-stage48.mjs
       - name: Retain evidence briefly
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: intl-mobile-stage48
+          name: intl-mobile-stage48-cjk
           path: qa-output/
           retention-days: 1
           if-no-files-found: error
