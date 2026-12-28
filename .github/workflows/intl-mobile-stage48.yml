@@ -12,7 +12,6 @@ jobs:
       - name: Install browser
         run: |
           npm install --no-save playwright@1.51.1
-          npx playwright install --with-deps chromium
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
       - name: Render all affected public routes
         run: |
@@ -26,10 +25,10 @@ jobs:
           const representative=new Set(['/en/sugar-in-drinks-reading-labels','/zh-cn/library/sugar-in-drinks-reading-labels','/vi/library/vi-sugar-in-drinks-reading-labels','/en/gastric-bypass-reversal','/zh-cn/library/december-2026-17','/vi/library/vi-december-2026-17']);
           const name=(p)=>p.slice(1).replaceAll('/','_');
           const mobile={viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true};
-          (async()=>{const browser=await chromium.launch({headless:true});const context=await browser.newContext(mobile);const entries=Object.entries(manifest);const results=[];let next=0;
+          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});const context=await browser.newContext(mobile);const entries=Object.entries(manifest);const results=[];let next=0;
           async function worker(){const page=await context.newPage();while(next<entries.length){const [path,expected]=entries[next++];let r={path,illustration:expected.illustration};try{
             const response=await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:27000});r.status=response.status();await page.locator('.intl-cover-v49').waitFor({state:'visible',timeout:16000});
-            await page.waitForFunction(()=>{const p=document.querySelector('.intl-cover-v49');const logo=p?.querySelector('.intl-cover-v49-logo'),im=p?.querySelector('.intl-cover-v49-photo');return logo?.complete&&(!im||im.complete)},{timeout:10000}).catch(()=>{});
+            await page.waitForFunction(()=>{const p=document.querySelector('.intl-cover-v49');const logo=p?.querySelector('.intl-cover-v49-logo'),im=p?.querySelector('.intl-cover-v49-photo');return logo?.complete&&(!im||im.complete)},null,{timeout:10000}).catch(()=>{});
             Object.assign(r,await page.evaluate(()=>{const c=document.querySelector('.intl-cover-v49'),box=c.getBoundingClientRect(),im=c.querySelector('.intl-cover-v49-photo'),f=c.querySelector('.intl-cover-v49-visual'),logo=c.querySelector('.intl-cover-v49-logo');const b=im?.getBoundingClientRect(),a=f?.getBoundingClientRect();return {kind:c.dataset.coverKind,lang:document.documentElement.lang,coverCount:document.querySelectorAll('.intl-cover-v49').length,logo:logo.naturalWidth>0,photo:im?im.naturalWidth>0:null,cropFilled:im?b.left<=a.left+1&&b.top<=a.top+1&&b.right>=a.right-1&&b.bottom>=a.bottom-1:null,coverFits:box.left>=-1&&box.right<=innerWidth+1&&box.width>200,overflow:document.documentElement.scrollWidth>innerWidth+2,localizedText:c.innerText,nav:document.querySelectorAll('.intl-languages a').length}}));
             if(representative.has(path)){await page.screenshot({path:'evidence/mobile_'+name(path)+'.png'});}
             r.pass=r.status===200&&r.coverCount===1&&r.logo&&r.coverFits&&!r.overflow&&(!expected.illustration?r.kind==='brand':r.kind==='illustration'&&r.photo&&r.cropFilled);
@@ -37,7 +36,7 @@ jobs:
           await Promise.all(Array.from({length:6},worker));
           const desktop=await browser.newContext({viewport:{width:1440,height:1000},deviceScaleFactor:1});
           const picks=[...representative].slice(0,3);
-          for(const path of picks){const page=await desktop.newPage();try{await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:30000});await page.locator('.intl-cover-v49').waitFor({state:'visible',timeout:16000});await page.waitForFunction(()=>document.querySelector('.intl-cover-v49-photo')?.complete,{timeout:10000}).catch(()=>{});await page.screenshot({path:'evidence/desktop_'+name(path)+'.png'});}catch(e){console.log(path,'desktop',e.message)}await page.close();}
+          for(const path of picks){const page=await desktop.newPage();try{await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:30000});await page.locator('.intl-cover-v49').waitFor({state:'visible',timeout:16000});await page.waitForFunction(()=>document.querySelector('.intl-cover-v49-photo')?.complete,null,{timeout:10000}).catch(()=>{});await page.screenshot({path:'evidence/desktop_'+name(path)+'.png'});}catch(e){console.log(path,'desktop',e.message)}await page.close();}
           await browser.close();results.sort((a,b)=>a.path.localeCompare(b.path));fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));const summary={total:results.length,passed:results.filter(x=>x.pass).length,illustrated:results.filter(x=>x.kind==='illustration'&&x.photo&&x.cropFilled).length,branded:results.filter(x=>x.kind==='brand').length,failures:results.filter(x=>!x.pass)};fs.writeFileSync('evidence/summary.json',JSON.stringify(summary,null,2));console.log(JSON.stringify(summary));if(summary.passed!==summary.total)process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
           JS
           node cover-qa.cjs
