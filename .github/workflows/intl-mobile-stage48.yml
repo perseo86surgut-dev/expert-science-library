@@ -1,53 +1,71 @@
-name: International public SEO confirmation (stage 48)
+name: International source cover inventory (stage 49)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
 permissions:
   contents: read
 jobs:
-  public-seo-qa:
+  public-cover-inventory:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Confirm only 24 changed robots tags and canonical URLs
+      - name: Inspect public source images without touching website
         run: |
-          mkdir -p qa-output
+          python -m pip install --quiet Pillow
+          mkdir -p inventory
           python - <<'PY'
-          import re, json, urllib.request, concurrent.futures
-          from html.parser import HTMLParser
+          import json, concurrent.futures, urllib.request, urllib.parse, re, io
           from pathlib import Path
-          groups=json.loads(re.search(r'const groups=(\[.*?\]);',Path('qa/intl-mobile-stage48.mjs').read_text()).group(1))
-          class Head(HTMLParser):
-            def __init__(self): super().__init__();self.robots=[];self.canonical=[];self.lang=None
+          from html.parser import HTMLParser
+          from PIL import Image,ImageDraw
+          paths=["/anemia-after-bariatrics","/articles/gastric-bypass-reversal","/b12-and-neurological-symptoms","/bariatric-operations","/bariatric-operations-bpd-ds","/bariatric-operations-esg","/bariatric-operations-lagb","/bariatric-operations-oagb","/bariatric-operations-revision","/bariatric-operations-rygb","/bariatric-operations-sadi-s","/bariatric-operations-sg","/bariatric-surgery-metabolism-research","/belkovye-produkty-posle-bariatrii","/constipation-after-bariatrics","/december-2026-08","/december-2026-09","/december-2026-10","/december-2026-11","/december-2026-12","/december-2026-13","/december-2026-14","/december-2026-15","/december-2026-16","/december-2026-17","/december-2026-18","/december-2026-19","/december-2026-20","/december-2026-21","/december-2026-22","/december-2026-23","/december-2026-24","/december-2026-25","/december-2026-26","/demping-i-gipoglikemiya-posle-bariatrii","/dumping-after-bariatrics","/eda-v-kafe-posle-bariatrii","/everyday-balanced-diet","/fatigue-after-bariatrics","/ferritin-after-bariatrics","/folate-and-b12","/follow-up-checklist","/food-intolerance-after-bariatrics","/food-reactions-without-unnecessary-restrictions","/hunger-satiety-and-habits","/hydration-after-bariatrics","/hydration-without-formulas","/hypoglycemia-after-bariatrics","/lab-monitoring-after-bariatrics","/nutrition-after-bariatric-surgery","/nutrition-on-glp1-therapy","/persistent-fatigue","/practical-monthly-nutrition-plan","/protein-after-bariatrics","/reading-supplement-labels","/sahara-v-napitkah-chitaem-etiketku","/supplement-interactions","/toshnota-na-glp1","/vitamin-b1-posle-bariatrii","/vitamin-b6-posle-bariatrii","/vitamin-d-and-calcium","/vitamin-d-evidence","/vitamins-after-bariatric-surgery","/vomiting-and-thiamine","/weight-plateau-before-new-diet","/zhelezo-ferritin-gemoglobin-posle-bariatrii"]
+          class Parser(HTMLParser):
+            def __init__(self):super().__init__();self.images=[];self.og=None
             def handle_starttag(self,tag,attrs):
               a=dict(attrs)
-              if tag=='html':self.lang=a.get('lang')
-              if tag=='meta' and a.get('name','').lower()=='robots':self.robots.append(a.get('content',''))
-              if tag=='link' and a.get('rel','').lower()=='canonical':self.canonical.append(a.get('href',''))
-          def verify(item):
-            lang,path=item; url='https://bariatria.pro'+path
-            r={'lang':lang,'url':url}
+              if tag=='meta' and a.get('property')=='og:image':self.og=a.get('content')
+              if tag=='img':self.images.append(a)
+          def get(url):
+            with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 Public educational asset inventory'}),timeout=22) as f:return f.read()
+          def inspect(ix):
+            n,path=ix;r={'n':n,'path':path}
             try:
-              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 public education SEO QA'}),timeout=20) as f:
-                r.update(status=f.status,final=f.geturl(),x_robots=f.headers.get('X-Robots-Tag')); h=Head();h.feed(f.read().decode('utf-8','replace'))
-              r.update(robots=h.robots,canonical=h.canonical,html_lang=h.lang)
-              tags=' '.join(h.robots+[r.get('x_robots') or '']).lower()
-              r['pass']=r['status']==200 and r['final']==url and h.canonical==[url] and h.lang==lang and 'noindex' not in tags and 'nofollow' not in tags and 'none' not in tags
-            except Exception as e:r.update(error=str(e),**{'pass':False})
-            print(json.dumps(r,ensure_ascii=False),flush=True);return r
-          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool: out=list(pool.map(verify,[(lang,g[lang]) for g in groups for lang in ('zh-CN','vi')]))
-          Path('qa-output/seo_results.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
-          print('Passed',sum(r['pass'] for r in out),'/',len(out))
-          assert all(r['pass'] for r in out)
+              p=Parser();p.feed(get('https://bariatria.pro'+path).decode('utf-8','replace'))
+              candidates=[a.get('data-original') or a.get('src','') for a in p.images if a.get('alt','').strip()]
+              candidates+=([p.og] if p.og else [])
+              candidates += [a.get('data-original') or a.get('src','') for a in p.images]
+              def valid(u):
+                return u and u.startswith('https://') and 'tildacdn' in urllib.parse.urlparse(u).netloc and not any(s in u.lower() for s in ['tildacopy','logo','loader','blank','avatar','favicon','.svg'])
+              for u in dict.fromkeys(candidates):
+                if not valid(u):continue
+                try:
+                  im=Image.open(io.BytesIO(get(u))).convert('RGB')
+                  if im.width<450 or im.height<230:continue
+                  r.update(src=u,width=im.width,height=im.height)
+                  im.thumbnail((420,280));im.save('inventory/%02d.jpg'%n,quality=82);break
+                except Exception:continue
+            except Exception as e:r['error']=str(e)
+            return r
+          with concurrent.futures.ThreadPoolExecutor(max_workers=7) as pool: results=list(pool.map(inspect,enumerate(paths,1)))
+          Path('inventory/inventory.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+          for offset in range(0,len(results),12):
+            out=Image.new('RGB',(1080,920),'white');d=ImageDraw.Draw(out)
+            for i,r in enumerate(results[offset:offset+12]):
+              x=(i%3)*360;y=(i//3)*230
+              d.text((x+4,y+2),str(r['n'])+' '+r['path'][:45],fill='black')
+              p=Path('inventory/%02d.jpg'%r['n'])
+              if p.exists():
+                im=Image.open(p);im.thumbnail((350,205));out.paste(im,(x+((360-im.width)//2),y+22))
+              else:d.text((x+8,y+50),'NO VALID IMAGE',fill='black')
+            out.save('inventory/sheet_%02d.jpg'%(offset//12+1),quality=85)
+          print('Usable-sized source assets:',sum('src' in r for r in results),'/',len(results))
           PY
-      - name: Retain verification
-        if: always()
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: intl-seo-stage48
-          path: qa-output/
+          name: intl-source-covers-stage49
+          path: inventory/
           retention-days: 1
           if-no-files-found: error
