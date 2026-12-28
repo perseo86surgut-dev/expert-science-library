@@ -1,31 +1,58 @@
-name: Verify one remaining Chinese article sample (stage 52)
+name: Verify English topic navigation (stage 55)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
 permissions:
   contents: read
 jobs:
-  verify-chinese-sg-only:
+  verify-new-en-topic-ui:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - run: |
-          npm install --no-save playwright@1.51.1
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
-      - name: Verify actual Chinese notice and wait for image loading
+      - run: npm install --no-save playwright@1.51.1
+      - name: Targeted English mobile topic and article checks
         run: |
           mkdir -p evidence
           cat > check.cjs <<'JS'
           const {chromium}=require('playwright'),fs=require('fs');
-          (async()=>{const b=await chromium.launch({channel:'chrome',headless:true});const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
-            const p=await ctx.newPage();const path='/zh-cn/library/bariatric-operations-sg',r={path,width:390,lang:'zh-CN'};
-            try{const response=await p.goto('https://bariatria.pro'+path,{waitUntil:'domcontentloaded',timeout:27000});r.status=response.status();await p.locator('.intl-cover-v49').waitFor({state:'visible',timeout:18000});await p.waitForFunction(()=>{const cover=document.querySelector('.intl-cover-v49');return ['.intl-cover-v49-logo','.intl-cover-v49-photo'].every(s=>{const im=cover?.querySelector(s);return im?.complete&&im.naturalWidth>0})},null,{timeout:15000});await p.evaluate(()=>document.fonts.ready);Object.assign(r,await p.evaluate(()=>{const c=document.querySelector('.intl-cover-v49'),box=c.getBoundingClientRect();return {lang:document.documentElement.lang,notice:document.body.innerText.includes('仅供健康教育，不替代个体诊断、治疗或专业医疗建议。'),coverFits:box.left>=-1&&box.right<=innerWidth+1,logo:c.querySelector('.intl-cover-v49-logo').naturalWidth,photo:c.querySelector('.intl-cover-v49-photo').naturalWidth,overflow:document.documentElement.scrollWidth>innerWidth+2}}));r.pass=r.status===200&&r.lang==='zh-CN'&&r.notice&&r.coverFits&&r.logo>0&&r.photo>0&&!r.overflow;}catch(e){r.error=String(e);r.pass=false;}await p.screenshot({path:'evidence/article_zh-CN_390_confirmed.png'});fs.writeFileSync('evidence/result.json',JSON.stringify(r,null,2));console.log(JSON.stringify(r));await b.close();if(!r.pass)process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
+          const origin='https://bariatria.pro';
+          const results=[];
+          const observe=async p=>p.evaluate(()=>{
+            const root=document.querySelector('#expert-en-reading-finder'),nav=root?.querySelector('.intl-en-topics-v55');
+            const all=[...document.querySelectorAll('#expert-en-section-main > .grid .card')];
+            const links=[...(nav?.querySelectorAll('a')||[])];
+            const fits=links.every(a=>{const r=a.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.height>=44&&a.scrollWidth<=a.clientWidth+2});
+            return {width:innerWidth,scrollWidth:document.documentElement.scrollWidth,all:all.length,visible:all.filter(a=>!a.dataset.enSearchHidden&&a.getBoundingClientRect().height).length,selected:root?.querySelector('[data-topic-filter]')?.value,links:links.length,fits,active:links.filter(a=>a.getAttribute('aria-current')==='true').map(a=>a.id),canonical:document.querySelector('link[rel=canonical]')?.href,alternates:document.querySelectorAll('head link[rel=alternate][hreflang]').length};
+          });
+          async function library(browser,w){
+            const r={type:'library',width:w};const ctx=await browser.newContext({viewport:{width:w,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await ctx.newPage();
+            try{
+              const resp=await p.goto(origin+'/en/library#topic-nutrients',{waitUntil:'domcontentloaded',timeout:27000});r.http=resp.status();
+              await p.locator('#expert-en-reading-finder[data-intl-topic-v55=true]').waitFor({state:'visible',timeout:18000});await p.evaluate(()=>document.fonts.ready);
+              r.nutrients=await observe(p);await p.screenshot({path:'evidence/en_topics_'+w+'.png'});
+              await p.locator('#topic-labels').tap();r.labels=await observe(p);
+              await p.locator('[data-reset]').tap();r.reset=await observe(p);
+              r.pass=r.http===200&&r.nutrients.width===w&&r.nutrients.scrollWidth<=w+2&&r.nutrients.all===39&&r.nutrients.visible===11&&r.nutrients.selected==='nutrients'&&r.nutrients.links===8&&r.nutrients.fits&&r.nutrients.active[0]==='topic-nutrients'&&r.nutrients.canonical===origin+'/en/library'&&r.nutrients.alternates===4&&r.labels.visible===2&&r.labels.selected==='labels'&&r.reset.visible===39&&r.reset.selected==='';
+            }catch(e){r.error=String(e);r.pass=false;await p.screenshot({path:'evidence/en_topics_'+w+'_error.png'}).catch(()=>{});}finally{results.push(r);await ctx.close()}
+          }
+          async function article(browser){
+            const w=390,r={type:'article',width:w};const ctx=await browser.newContext({viewport:{width:w,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await ctx.newPage();
+            try{
+              const resp=await p.goto(origin+'/en/bariatric-operations-rygb',{waitUntil:'domcontentloaded',timeout:27000});r.http=resp.status();
+              const link=p.locator('#expert-en-article-nav .intl-en-topic-v55');await link.waitFor({state:'visible',timeout:18000});await p.evaluate(()=>document.fonts.ready);
+              r.article=await p.evaluate(()=>{const a=document.querySelector('#expert-en-article-nav .intl-en-topic-v55'),b=a.getBoundingClientRect();return {label:a.textContent,href:a.href,fits:b.left>=-1&&b.right<=innerWidth+1,overflow:document.documentElement.scrollWidth>innerWidth+2,notice:document.querySelector('#expert-en-article-nav p')?.textContent,alternates:document.querySelectorAll('head link[rel=alternate][hreflang]').length}});
+              await link.scrollIntoViewIfNeeded();await p.screenshot({path:'evidence/en_article_topic_390.png'});
+              await link.tap();await p.locator('#expert-en-reading-finder[data-intl-topic-v55=true]').waitFor({state:'visible',timeout:18000});r.destination=await observe(p);
+              r.pass=r.http===200&&r.article.fits&&!r.article.overflow&&r.article.alternates===4&&r.article.href===origin+'/en/library#topic-operations'&&r.article.notice?.includes('Educational information only')&&r.destination.visible===9&&r.destination.selected==='operations'&&r.destination.scrollWidth<=w+2;
+            }catch(e){r.error=String(e);r.pass=false;await p.screenshot({path:'evidence/en_article_topic_390_error.png'}).catch(()=>{});}finally{results.push(r);await ctx.close()}
+          }
+          (async()=>{const b=await chromium.launch({channel:'chrome',headless:true});await Promise.all([library(b,320),library(b,390),article(b)]);await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));if(results.length!==3||results.some(r=>!r.pass))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
           JS
           node check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: intl-chinese-sg-stage52-exact-check
+          name: intl-en-topic-mobile-stage55
           path: evidence/
           retention-days: 1
           if-no-files-found: error
