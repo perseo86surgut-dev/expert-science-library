@@ -1,4 +1,4 @@
-name: Verify international library cards (stage 56)
+name: Diagnose narrow ZH and VI page width (stage 56)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
@@ -20,39 +20,24 @@ jobs:
           mkdir -p evidence
           cat > check.cjs <<'JS'
           const {chromium}=require('playwright'),fs=require('fs');
-          const origin='https://bariatria.pro';
-          const locales=[['en','/en/library',39,'vitamin','#expert-en-reading-finder [data-query]'],['zh','/zh-cn/library',66,'维生素','#intl-article-search'],['vi','/vi/library',66,'vitamin','#intl-article-search']];
-          const results=[];
-          const state=p=>p.evaluate(()=>{
-           const a=[...document.querySelectorAll('a[data-intl-thumb-v56]')];
-           const v=a.filter(a=>a.getClientRects().length&&a.getBoundingClientRect().height);
-           const info=a=>{const r=a.getBoundingClientRect(),title=a.querySelector('.intl-thumb-title-v56'),tr=title.getBoundingClientRect(),frame=a.querySelector('.intl-thumb-v56'),fr=frame.getBoundingClientRect(),img=frame.querySelector('img');return {path:a.pathname,src:img.src,fit:r.left>=-1&&r.right<=innerWidth+1&&r.height>=44&&tr.left>=r.left-1&&tr.right<=r.right+1&&tr.width>=70&&title.scrollWidth<=title.clientWidth+2&&fr.width>=55&&fr.right<=tr.left+1,lazy:img.loading==='lazy',decorative:img.alt===''&&frame.getAttribute('aria-hidden')==='true'}};
-           return {width:innerWidth,scrollWidth:document.documentElement.scrollWidth,count:a.length,visible:v.length,allFit:v.every(x=>info(x).fit),allLazy:a.every(x=>info(x).lazy&&info(x).decorative),routes:a.map(x=>info(x).path),failed:document.querySelectorAll('[data-intl-thumb-failed]').length,alternates:document.querySelectorAll('head link[hreflang]').length,marker:document.documentElement.dataset.intlLibraryCovers};
-          });
-          async function run(browser,loc,w){
-           const [lang,route,expected,query,selector]=loc,r={lang,width:w,expected};const c=await browser.newContext({viewport:{width:w,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await c.newPage();const card=p.locator('[data-intl-thumb-v56]');
-           try {
-           const response=await p.goto(origin+route,{waitUntil:'domcontentloaded',timeout:35000});r.http=response.status();
-           await p.waitForFunction(n=>document.querySelectorAll('[data-intl-thumb-v56]').length===n,expected,{timeout:18000});await p.evaluate(()=>document.fonts.ready);
-           r.initial=await state(p);
-           if(lang==='en'&&w===320){const s=await c.newCDPSession(p);await s.send('DOM.enable');await s.send('CSS.enable');const {root}=await s.send('DOM.getDocument');const {nodeId}=await s.send('DOM.querySelector',{nodeId:root.nodeId,selector:'a[href="https://bariatria.pro/zh-cn/library"],a[href="/zh-cn/library"]'});if(nodeId)r.cjkFonts=(await s.send('CSS.getPlatformFontsForNode',{nodeId})).fonts;await p.screenshot({path:'evidence/en_language_switch_320.png'});}
-           const input=p.locator(selector);await input.fill(query);await p.waitForFunction(n=>[...document.querySelectorAll('[data-intl-thumb-v56]')].filter(a=>a.getClientRects().length&&a.getBoundingClientRect().height).length<n,expected);r.filter=await state(p);
-           await input.fill('');await p.waitForFunction(n=>[...document.querySelectorAll('[data-intl-thumb-v56]')].filter(a=>a.getClientRects().length&&a.getBoundingClientRect().height).length===n,expected);r.reset=await state(p);
-           await card.first().scrollIntoViewIfNeeded();await p.waitForFunction(()=>{const img=document.querySelector('[data-intl-thumb-v56] img');return img&&img.complete&&img.naturalWidth>0},null,{timeout:20000});
-           // After scrolling wait for cards in the actually visible viewport to load, never force all images.
-           await p.waitForFunction(()=>[...document.querySelectorAll('[data-intl-thumb-v56]')].filter(a=>{let r=a.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight}).every(a=>a.querySelector('img').naturalWidth>0),null,{timeout:20000});
-           r.sample=await p.evaluate(()=>[...document.querySelectorAll('[data-intl-thumb-v56]')].filter(a=>{const r=a.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight}).map(a=>({title:a.textContent,path:a.pathname,loaded:a.querySelector('img').naturalWidth})));
-           await p.screenshot({path:'evidence/'+lang+'_cards_'+w+'.png'});
-           r.pass=r.http===200&&r.initial.count===expected&&r.initial.visible===expected&&r.initial.marker==='v56'&&r.initial.allFit&&r.initial.allLazy&&r.initial.scrollWidth<=w+2&&r.initial.alternates===4&&r.filter.visible>0&&r.filter.visible<expected&&r.filter.allFit&&r.reset.visible===expected&&r.reset.allFit&&r.reset.failed===0&&r.sample.length>=1&&r.sample.every(a=>a.loaded>0);
-           }catch(e){r.error=String(e);r.pass=false;await p.screenshot({path:'evidence/'+lang+'_error_'+w+'.png'}).catch(()=>{});}finally{results.push(r);await c.close();}
-          }
-          (async()=>{const b=await chromium.launch({channel:'chrome',headless:true});for(const w of [390,320])await Promise.all(locales.map(l=>run(b,l,w)));await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results.map(({lang,width,pass,error,initial,filter,reset,sample,cjkFonts})=>({lang,width,pass,error,initial:initial&&{...initial,routes:undefined},filtered:filter?.visible,reset:reset?.visible,sample:sample?.length,cjkFonts}))));if(results.length!==6||results.some(x=>!x.pass))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
+          const origin='https://bariatria.pro',results=[];
+          const inspect=()=>{const cw=document.documentElement.clientWidth;return {innerWidth,clientWidth:cw,scrollWidth:document.documentElement.scrollWidth,bodyWidth:document.body.scrollWidth,offenders:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>cw+1||r.left< -1)&&!e.closest('.intl-thumb-v56')}).map(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return {tag:e.tagName,cls:typeof e.className==='string'?e.className:undefined,id:e.id,r:[r.left,r.right,r.width],scroll:e.scrollWidth,client:e.clientWidth,overflow:s.overflowX,position:s.position,txt:e.textContent?.trim().slice(0,60)}}).sort((a,b)=>b.r[1]-a.r[1]).slice(0,30)}};
+          async function run(b,language,path){const c=await b.newContext({viewport:{width:320,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await c.newPage();const r={language};try{
+          await p.goto(origin+path,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.querySelectorAll('[data-intl-thumb-v56]').length===66);await p.evaluate(()=>document.fonts.ready);
+          r.live=await p.evaluate(inspect);
+          // temporary browser-only diagnostic: CSS containment for the likely source, no live site changes
+          r.clipped=await p.evaluate(()=>{let style=document.createElement('style');style.id='diagnostic-clip';style.textContent='.intl-content .intl-group .intl-grid>a[data-intl-thumb-v56]{overflow:hidden!important}';document.head.append(style);return {innerWidth,scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth}});
+          await p.evaluate(()=>document.getElementById('diagnostic-clip').remove());
+          await p.evaluate(()=>{document.getElementById('intl-library-covers-v56').remove();for(const a of document.querySelectorAll('[data-intl-thumb-v56]')){a.querySelector('.intl-thumb-v56')?.remove();const t=a.querySelector('.intl-thumb-title-v56');while(t.firstChild)a.insertBefore(t.firstChild,t);t.remove();a.removeAttribute('data-intl-thumb-v56')}});
+          r.prethumb=await p.evaluate(inspect);
+          }catch(e){r.error=String(e)}finally{results.push(r);await c.close()}}
+          (async()=>{let b=await chromium.launch({channel:'chrome',headless:true});await Promise.all([run(b,'zh','/zh-cn/library'),run(b,'vi','/vi/library')]);await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));})().catch(e=>{console.error(e);process.exitCode=1});
           JS
           node check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: intl-library-cards-stage56
+          name: intl-library-overflow-diagnostic-stage56
           path: evidence/
           retention-days: 1
           if-no-files-found: error
