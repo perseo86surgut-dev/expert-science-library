@@ -1,0 +1,29 @@
+name: International mobile QA (stage 48)
+on:
+  push:
+    branches: [qa/intl-mobile-stage48-20261228]
+permissions:
+  contents: read
+jobs:
+  public-mobile-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test dependency
+        run: npm install --no-save --no-audit --no-fund playwright@1.51.1
+      - name: Test public responsive pages only
+        run: node qa/intl-mobile-stage48.mjs
+      - name: Retain evidence briefly
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: intl-mobile-stage48
+          path: qa-output/
+          retention-days: 1
+          if-no-files-found: error
