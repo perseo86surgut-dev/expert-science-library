@@ -1,4 +1,4 @@
-name: Diagnose narrow ZH and VI page width (stage 56)
+name: Confirm corrected ZH/VI full-text toggle width (stage 56)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
@@ -21,23 +21,22 @@ jobs:
           cat > check.cjs <<'JS'
           const {chromium}=require('playwright'),fs=require('fs');
           const origin='https://bariatria.pro',results=[];
-          const inspect=()=>{const cw=document.documentElement.clientWidth;return {innerWidth,clientWidth:cw,scrollWidth:document.documentElement.scrollWidth,bodyWidth:document.body.scrollWidth,offenders:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>cw+1||r.left< -1)&&!e.closest('.intl-thumb-v56')}).map(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return {tag:e.tagName,cls:typeof e.className==='string'?e.className:undefined,id:e.id,r:[r.left,r.right,r.width],scroll:e.scrollWidth,client:e.clientWidth,overflow:s.overflowX,position:s.position,txt:e.textContent?.trim().slice(0,60)}}).sort((a,b)=>b.r[1]-a.r[1]).slice(0,30)}};
-          async function run(b,language,path){const c=await b.newContext({viewport:{width:320,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await c.newPage();const r={language};try{
-          await p.goto(origin+path,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.querySelectorAll('[data-intl-thumb-v56]').length===66);await p.evaluate(()=>document.fonts.ready);
-          r.live=await p.evaluate(inspect);
-          // temporary browser-only diagnostic: CSS containment for the likely source, no live site changes
-          r.clipped=await p.evaluate(()=>{let style=document.createElement('style');style.id='diagnostic-clip';style.textContent='.intl-content .intl-group .intl-grid>a[data-intl-thumb-v56]{overflow:hidden!important}';document.head.append(style);return {innerWidth,scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth}});
-          await p.evaluate(()=>document.getElementById('diagnostic-clip').remove());
-          await p.evaluate(()=>{document.getElementById('intl-library-covers-v56').remove();for(const a of document.querySelectorAll('[data-intl-thumb-v56]')){a.querySelector('.intl-thumb-v56')?.remove();const t=a.querySelector('.intl-thumb-title-v56');while(t.firstChild)a.insertBefore(t.firstChild,t);t.remove();a.removeAttribute('data-intl-thumb-v56')}});
-          r.prethumb=await p.evaluate(inspect);
-          }catch(e){r.error=String(e)}finally{results.push(r);await c.close()}}
-          (async()=>{let b=await chromium.launch({channel:'chrome',headless:true});await Promise.all([run(b,'zh','/zh-cn/library'),run(b,'vi','/vi/library')]);await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));})().catch(e=>{console.error(e);process.exitCode=1});
+          const inspect=p=>p.evaluate(()=>{const el=document.querySelector('#intl-catalog-v51-toggle'),r=el.getBoundingClientRect();return {width:innerWidth,clientWidth:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,button:{left:r.left,right:r.right,width:r.width,boxSizing:getComputedStyle(el).boxSizing,expanded:el.getAttribute('aria-expanded')},thumbs:document.querySelectorAll('[data-intl-thumb-v56]').length}});
+          async function test(b,lang,route,w){const c=await b.newContext({viewport:{width:w,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await c.newPage(),r={lang,width:w};
+          try{let response=await p.goto(origin+route,{waitUntil:'domcontentloaded',timeout:35000});r.http=response.status();await p.waitForFunction(()=>document.querySelectorAll('[data-intl-thumb-v56]').length===66);await p.evaluate(()=>document.fonts.ready);r.collapsed=await inspect(p);const toggle=p.locator('#intl-catalog-v51-toggle');await toggle.click();r.expanded=await inspect(p);await toggle.click();r.recollapsed=await inspect(p);
+          const card=p.locator('[data-intl-thumb-v56]').first();await card.scrollIntoViewIfNeeded();await p.waitForFunction(()=>document.querySelector('[data-intl-thumb-v56] img').naturalWidth>0);
+          await p.waitForFunction(()=>[...document.querySelectorAll('[data-intl-thumb-v56]')].filter(a=>{let r=a.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight}).every(a=>a.querySelector('img').naturalWidth>0),null,{timeout:20000});
+          await p.screenshot({path:'evidence/'+lang+'_final_'+w+'.png'});
+          const good=t=>t.width===w&&t.clientWidth===w&&t.scrollWidth<=w+1&&t.button.boxSizing==='border-box'&&t.button.left>=0&&t.button.right<=w+1&&t.thumbs===66;
+          r.pass=r.http===200&&good(r.collapsed)&&good(r.recollapsed)&&r.collapsed.button.expanded==='false'&&r.expanded.button.expanded==='true'&&r.recollapsed.button.expanded==='false';
+          }catch(e){r.error=String(e);r.pass=false;await p.screenshot({path:'evidence/'+lang+'_error_'+w+'.png'}).catch(()=>{});}finally{results.push(r);await c.close()}}
+          (async()=>{const b=await chromium.launch({channel:'chrome',headless:true});await Promise.all([320,390].flatMap(w=>[['zh','/zh-cn/library'],['vi','/vi/library']].map(([l,r])=>test(b,l,r,w))));await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));if(results.length!==4||results.some(r=>!r.pass))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
           JS
           node check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: intl-library-overflow-diagnostic-stage56
+          name: intl-library-width-final-stage56
           path: evidence/
           retention-days: 1
           if-no-files-found: error
