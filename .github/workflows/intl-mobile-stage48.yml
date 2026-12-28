@@ -1,4 +1,4 @@
-name: Confirm corrected ZH/VI full-text toggle width (stage 56)
+name: Verify international resource navigation (stage 57)
 on:
   push:
     branches: [qa/intl-mobile-stage48-20261228]
@@ -15,28 +15,31 @@ jobs:
           sudo apt-get install -y --no-install-recommends fonts-noto-cjk
           fc-match :lang=zh
       - run: npm install --no-save playwright@1.51.1
-      - name: Targeted mobile cards, search and text checks
+      - name: Targeted resource navigation checks
         run: |
           mkdir -p evidence
           cat > check.cjs <<'JS'
           const {chromium}=require('playwright'),fs=require('fs');
-          const origin='https://bariatria.pro',results=[];
-          const inspect=p=>p.evaluate(()=>{const el=document.querySelector('#intl-catalog-v51-toggle'),r=el.getBoundingClientRect();return {width:innerWidth,clientWidth:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,button:{left:r.left,right:r.right,width:r.width,boxSizing:getComputedStyle(el).boxSizing,expanded:el.getAttribute('aria-expanded')},thumbs:document.querySelectorAll('[data-intl-thumb-v56]').length}});
-          async function test(b,lang,route,w){const c=await b.newContext({viewport:{width:w,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});const p=await c.newPage(),r={lang,width:w};
-          try{let response=await p.goto(origin+route,{waitUntil:'domcontentloaded',timeout:35000});r.http=response.status();await p.waitForFunction(()=>document.querySelectorAll('[data-intl-thumb-v56]').length===66);await p.evaluate(()=>document.fonts.ready);r.collapsed=await inspect(p);const toggle=p.locator('#intl-catalog-v51-toggle');await toggle.click();r.expanded=await inspect(p);await toggle.click();r.recollapsed=await inspect(p);
-          const card=p.locator('[data-intl-thumb-v56]').first();await card.scrollIntoViewIfNeeded();await p.waitForFunction(()=>document.querySelector('[data-intl-thumb-v56] img').naturalWidth>0);
-          await p.waitForFunction(()=>[...document.querySelectorAll('[data-intl-thumb-v56]')].filter(a=>{let r=a.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight}).every(a=>a.querySelector('img').naturalWidth>0),null,{timeout:20000});
-          await p.screenshot({path:'evidence/'+lang+'_final_'+w+'.png'});
-          const good=t=>t.width===w&&t.clientWidth===w&&t.scrollWidth<=w+1&&t.button.boxSizing==='border-box'&&t.button.left>=0&&t.button.right<=w+1&&t.thumbs===66;
-          r.pass=r.http===200&&good(r.collapsed)&&good(r.recollapsed)&&r.collapsed.button.expanded==='false'&&r.expanded.button.expanded==='true'&&r.recollapsed.button.expanded==='false';
-          }catch(e){r.error=String(e);r.pass=false;await p.screenshot({path:'evidence/'+lang+'_error_'+w+'.png'}).catch(()=>{});}finally{results.push(r);await c.close()}}
-          (async()=>{const b=await chromium.launch({channel:'chrome',headless:true});await Promise.all([320,390].flatMap(w=>[['zh','/zh-cn/library'],['vi','/vi/library']].map(([l,r])=>test(b,l,r,w))));await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));if(results.length!==4||results.some(r=>!r.pass))process.exitCode=1;})().catch(e=>{console.error(e);process.exitCode=1});
+          const cases={en:['/en/library','section[aria-labelledby="en-reading-guides"]','li>a',['/en/recipes-and-portions','/en/compass','/en/books','/en/animated-stories']],zh:['/zh-cn/library','.intl-resources-v57','.v57-grid>a',['/zh-cn/bariatric-surgery-metabolism-research','/zh-cn/health','/zh-cn/recipes-and-portions','/zh-cn/supplements-without-illusions','/zh-cn/books']],vi:['/vi/library','.intl-resources-v57','.v57-grid>a',['/vi/bariatric-surgery-metabolism-research','/vi/health','/vi/recipes-and-portions','/vi/supplements-without-illusions','/vi/books']]};
+          const results=[],origin='https://bariatria.pro';
+          function lum(rgb){let v=rgb.match(/\d+/g).slice(0,3).map(v=>{let s=+v/255;return s<=.04045?s/12.92:((s+.055)/1.055)**2.4});return .2126*v[0]+.7152*v[1]+.0722*v[2]}
+          async function test(b,l,w){let [path,selector,linkSel,wanted]=cases[l];const c=await b.newContext({viewport:{width:w,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});let p=await c.newPage(),r={lang:l,w};
+          try{r.http=(await p.goto(origin+path,{waitUntil:'domcontentloaded',timeout:35000})).status();const panel=p.locator(selector);await panel.waitFor({state:'visible'});await p.locator('#intl-resource-nav-v57').waitFor({state:'attached'});await p.evaluate(()=>document.fonts.ready);const measure=()=>p.evaluate(({selector,linkSel})=>{let panel=document.querySelector(selector);return {viewport:innerWidth,client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,links:[...panel.querySelectorAll(linkSel)].map(a=>{let z=a.getBoundingClientRect(),s=getComputedStyle(a);return {path:new URL(a.href).pathname,text:a.textContent,h:z.height,left:z.left,right:z.right,fg:s.color,bg:s.backgroundColor}}),open:panel.querySelector('details')?.open,notes:panel.querySelector('.v57-notices')?.innerText||null}}, {selector,linkSel});
+          r.before=await measure();r.minContrast=Math.min(...r.before.links.map(x=>{const a=lum(x.fg),b=lum(x.bg);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)}));
+          await panel.locator(linkSel).first().scrollIntoViewIfNeeded();await p.screenshot({path:'evidence/'+l+'_resources_'+w+'.png'});
+          if(l!=='en'){let summary=panel.locator('summary');await summary.click();r.expanded=await measure();r.topics=await panel.locator('.v57-topics article').count();r.extraLinks=await panel.locator('.v57-other a').count();await summary.click();r.after=await measure()}
+          const good=x=>x.viewport===w&&x.client===w&&x.scroll<=w+1&&x.links.length===wanted.length&&x.links.every((a,i)=>a.path===wanted[i]&&a.h>=44&&a.left>=0&&a.right<=w+1&&a.text.trim());
+          r.pass=r.http===200&&good(r.before)&&r.minContrast>=4.5&&(l==='en'||(r.before.open===false&&r.expanded.open===true&&good(r.expanded)&&r.topics===4&&r.extraLinks===4&&r.after.open===false&&good(r.after)&&r.before.notes));
+          if(w===390){const a=panel.locator(linkSel).filter({hasText:l==='en'?'Recipes and portions':l==='zh'?'菜谱与理解食物分量':'Món ăn và cách hiểu khẩu phần'});await Promise.all([p.waitForURL('**/recipes-and-portions'),a.click()]);r.route=p.url();r.destinationTitle=await p.title();r.pass=Boolean(r.pass)&&r.route===origin+(l==='zh'?'/zh-cn':'/'+l)+'/recipes-and-portions'&&!!r.destinationTitle;}
+          r.pass=Boolean(r.pass);
+          }catch(e){r.error=String(e);r.pass=false;await p.screenshot({path:'evidence/'+l+'_error_'+w+'.png'}).catch(()=>{});}finally{results.push(r);await c.close()}}
+          (async()=>{const b=await chromium.launch({channel:'chrome',headless:true});await Promise.all([320,390].flatMap(w=>Object.keys(cases).map(l=>test(b,l,w))));await b.close();fs.writeFileSync('evidence/results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results.map(r=>({l:r.lang,w:r.w,http:r.http,pass:r.pass,contrast:r.minContrast,scroll:r.before?.scroll,links:r.before?.links.length,route:r.route,error:r.error}))));if(results.length!==6||results.some(r=>!r.pass))process.exitCode=1})().catch(e=>{console.error(e);process.exitCode=1});
           JS
           node check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: intl-library-width-final-stage56
+          name: intl-resource-navigation-stage57
           path: evidence/
           retention-days: 1
           if-no-files-found: error
